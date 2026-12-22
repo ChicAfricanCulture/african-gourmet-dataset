@@ -20,6 +20,7 @@ abstract: >-
 authors:
   - family-names: Newton
     given-names: Ivy
+    orcid: "https://orcid.org/0009-0005-1533-5414"
 repository-code: "https://github.com/ChicAfricanCulture/african-gourmet-dataset"
 url: "https://www.theafricangourmet.com"
 date-released: "2026-12-22"
