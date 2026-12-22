@@ -1,0 +1,4 @@
+probe
+A: &amp; B: " C: &lt; D: &gt;
+E: &AMP; F: &Amp; G: &#38; H: &#x26; I: ' J: bare & end
+K: </script> L: <b>x</b>
