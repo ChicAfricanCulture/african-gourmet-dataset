@@ -2,6 +2,15 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "The African Gourmet Archival Dataset (2009–Present)"
+version: "1.0.0"
+doi: 10.5281/zenodo.25524277
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25524277
+    description: "Zenodo DOI for version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25524276
+    description: "Zenodo Concept DOI representing all versions of this dataset"
 abstract: >-
   A complete, structured archive of every published post on The African Gourmet
   (https://www.theafricangourmet.com), an independent blog by Ivy Newton that combines
