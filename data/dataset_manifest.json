@@ -1,0 +1,428 @@
+{
+  "generated_at_utc": "2026-12-22T10:48:35Z",
+  "source_feed": "https://www.theafricangourmet.com/feeds/posts/default?alt=json&max-results=200",
+  "feed_total_results": 123,
+  "posts_captured": 123,
+  "count_matches_feed": true,
+  "fetch_strategy": [
+    "start-index"
+  ],
+  "fetch_requests": 2,
+  "summary": {
+    "posts": 123,
+    "earliest_published": "2009-03-01T12:00:00.000-05:00",
+    "latest_published": "2026-12-19T09:00:00.000-05:00",
+    "word_count_total": 139317,
+    "word_count_mean": 1132.7,
+    "word_count_median": 962,
+    "word_count_min": 524,
+    "word_count_max": 3341,
+    "unique_labels": 312,
+    "top_20_labels": [
+      {
+        "label": "South Africa",
+        "posts": 11
+      },
+      {
+        "label": "African Recipes",
+        "posts": 8
+      },
+      {
+        "label": "African food",
+        "posts": 6
+      },
+      {
+        "label": "African food history",
+        "posts": 6
+      },
+      {
+        "label": "Cassava",
+        "posts": 5
+      },
+      {
+        "label": "Nigeria",
+        "posts": 5
+      },
+      {
+        "label": "Tanzania",
+        "posts": 5
+      },
+      {
+        "label": "Vegetarian",
+        "posts": 5
+      },
+      {
+        "label": "African cuisine",
+        "posts": 4
+      },
+      {
+        "label": "Rice",
+        "posts": 4
+      },
+      {
+        "label": "Women",
+        "posts": 4
+      },
+      {
+        "label": "African history",
+        "posts": 4
+      },
+      {
+        "label": "Senegal",
+        "posts": 4
+      },
+      {
+        "label": "East Africa",
+        "posts": 4
+      },
+      {
+        "label": "Kenya",
+        "posts": 4
+      },
+      {
+        "label": "Ethiopia",
+        "posts": 4
+      },
+      {
+        "label": "Uganda",
+        "posts": 4
+      },
+      {
+        "label": "Food History",
+        "posts": 4
+      },
+      {
+        "label": "Traditional Drinks",
+        "posts": 4
+      },
+      {
+        "label": "Bananas",
+        "posts": 3
+      }
+    ],
+    "posts_by_year": {
+      "2009": 6,
+      "2010": 2,
+      "2011": 1,
+      "2012": 3,
+      "2013": 1,
+      "2014": 5,
+      "2015": 11,
+      "2016": 14,
+      "2017": 13,
+      "2018": 14,
+      "2019": 8,
+      "2020": 3,
+      "2022": 1,
+      "2023": 7,
+      "2024": 3,
+      "2025": 9,
+      "2026": 22
+    },
+    "posts_by_decade": {
+      "2000s": 6,
+      "2010s": 72,
+      "2020s": 45
+    },
+    "content_type_breakdown": {
+      "recipe": 43,
+      "ingredient_profile": 33,
+      "cultural_foodways": 18,
+      "historical": 13,
+      "essay": 12,
+      "field_notes": 2,
+      "technique": 2
+    },
+    "geographic_coverage": {
+      "Pan-African": 41,
+      "South Africa": 10,
+      "West Africa": 7,
+      "Nigeria": 4,
+      "Southern Africa": 3,
+      "Liberia": 3,
+      "Senegal": 3,
+      "Egypt": 3,
+      "Sudan": 3,
+      "Uganda": 2,
+      "Ghana": 2,
+      "Tanzania": 2,
+      "African Diaspora": 2,
+      "Republic of the Congo": 2,
+      "Ethiopia": 2,
+      "Zambia": 2,
+      "Comoros": 1,
+      "Angola": 1,
+      "The Gambia": 1,
+      "Bara": 1,
+      "Cabo Verde": 1,
+      "Karamojong & Maasai": 1,
+      "Zanzibar": 1,
+      "Igbo": 1,
+      "(unclear)": 1,
+      "Ethiopia & Kenya": 1,
+      "Zimbabwe": 1,
+      "Senegal & Sudan": 1,
+      "Somalia": 1,
+      "Swahili": 1,
+      "Ndebele": 1,
+      "Kenya": 1,
+      "Madagascar": 1,
+      "Lesotho": 1,
+      "Algeria": 1,
+      "North Africa": 1,
+      "Zulu": 1,
+      "Khoikhoi": 1,
+      "Eritrea": 1,
+      "Côte d'Ivoire": 1,
+      "Ghana & Nigeria": 1,
+      "Dagara": 1,
+      "Nigeria & South Africa": 1,
+      "Rwanda": 1,
+      "Botswana": 1,
+      "Mali": 1,
+      "Mauritania & Niger & Nigeria": 1,
+      "São Tomé and Príncipe": 1
+    },
+    "top_25_ingredients_or_dishes": [
+      {
+        "term": "pepper/chili",
+        "posts": 31
+      },
+      {
+        "term": "stew",
+        "posts": 27
+      },
+      {
+        "term": "salt",
+        "posts": 26
+      },
+      {
+        "term": "onion",
+        "posts": 25
+      },
+      {
+        "term": "rice",
+        "posts": 19
+      },
+      {
+        "term": "maize/corn",
+        "posts": 18
+      },
+      {
+        "term": "tomato",
+        "posts": 17
+      },
+      {
+        "term": "garlic",
+        "posts": 16
+      },
+      {
+        "term": "cassava",
+        "posts": 15
+      },
+      {
+        "term": "fermentation",
+        "posts": 15
+      },
+      {
+        "term": "beans",
+        "posts": 14
+      },
+      {
+        "term": "chicken",
+        "posts": 12
+      },
+      {
+        "term": "butter/ghee",
+        "posts": 12
+      },
+      {
+        "term": "sugar",
+        "posts": 12
+      },
+      {
+        "term": "milk",
+        "posts": 11
+      },
+      {
+        "term": "fish",
+        "posts": 10
+      },
+      {
+        "term": "bread",
+        "posts": 10
+      },
+      {
+        "term": "soup",
+        "posts": 10
+      },
+      {
+        "term": "sorghum",
+        "posts": 10
+      },
+      {
+        "term": "banana",
+        "posts": 9
+      },
+      {
+        "term": "groundnut/peanut",
+        "posts": 9
+      },
+      {
+        "term": "eggs",
+        "posts": 9
+      },
+      {
+        "term": "leafy greens",
+        "posts": 9
+      },
+      {
+        "term": "millet",
+        "posts": 9
+      },
+      {
+        "term": "ginger",
+        "posts": 8
+      }
+    ],
+    "posts_with_images": 122,
+    "total_images": 231,
+    "posts_with_recipe_signals": 69,
+    "posts_with_recipe_markup": 65,
+    "posts_with_external_links": 117,
+    "total_external_links": 1009,
+    "total_internal_links": 198,
+    "top_15_external_domains": [
+      {
+        "domain": "en.wikipedia.org",
+        "posts": 80
+      },
+      {
+        "domain": "blogger.googleusercontent.com",
+        "posts": 31
+      },
+      {
+        "domain": "fao.org",
+        "posts": 16
+      },
+      {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "posts": 14
+      },
+      {
+        "domain": "africanfood.recipes",
+        "posts": 12
+      },
+      {
+        "domain": "doi.org",
+        "posts": 9
+      },
+      {
+        "domain": "agris.fao.org",
+        "posts": 9
+      },
+      {
+        "domain": "link.springer.com",
+        "posts": 8
+      },
+      {
+        "domain": "atlasobscura.com",
+        "posts": 6
+      },
+      {
+        "domain": "apps.worldagroforestry.org",
+        "posts": 6
+      },
+      {
+        "domain": "npr.org",
+        "posts": 5
+      },
+      {
+        "domain": "sbs.com.au",
+        "posts": 5
+      },
+      {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "posts": 5
+      },
+      {
+        "domain": "saveur.com",
+        "posts": 5
+      },
+      {
+        "domain": "dailymaverick.co.za",
+        "posts": 5
+      }
+    ],
+    "posts_with_citations_or_references": 117,
+    "total_reference_entries": 1104,
+    "posts_updated_after_publish": 123,
+    "posts_with_embedded_video": 11,
+    "posts_with_no_labels": 1,
+    "research_theme_counts": {
+      "sensory_and_embodied_knowledge": 14,
+      "archival_absence_and_silences": 12,
+      "representation_misreading_and_spectacle": 9,
+      "womens_labor_and_gender": 15,
+      "trade_migration_and_diaspora": 30,
+      "land_ecology_and_indigenous_crops": 16,
+      "fermentation_preservation_and_craft": 15,
+      "ceremony_ritual_hospitality_and_the_sacred": 22,
+      "scarcity_hunger_and_resilience": 11,
+      "oral_tradition_memory_names_and_language": 17,
+      "discarded_devalued_and_resourceful_foods": 7,
+      "health_illness_healing_and_care": 6,
+      "power_colonialism_institutions_and_access": 15,
+      "food_sovereignty_seeds_and_ownership": 4
+    },
+    "posts_with_research_themes": 99,
+    "posts_with_no_research_themes": 24,
+    "authors": {
+      "Ivy Newton": 123
+    }
+  },
+  "changes_since_previous_run": {
+    "previous_dataset_present": true,
+    "new_posts": [],
+    "updated_posts": [
+      {
+        "post_id": "2793471362104406151",
+        "title": "How to Clean and Cook Chicken Feet, Step by Step",
+        "url": "https://www.theafricangourmet.com/2017/02/how-to-prepare-chicken-feet.html",
+        "changes": [
+          "content_html_changed",
+          "word_count 1922 -> 2027",
+          "citations no -> yes"
+        ],
+        "previous_updated_date": "2026-12-22T04:53:55.776-05:00",
+        "updated_date": "2026-12-22T05:31:56.550-05:00"
+      },
+      {
+        "post_id": "3597373760586183150",
+        "title": "Prison Food at Luzira, Uganda: Posho, Beans and Little Else",
+        "url": "https://www.theafricangourmet.com/2015/04/uganda-luzira-maximum-security-prison.html",
+        "changes": [
+          "content_html_changed",
+          "word_count 814 -> 930",
+          "citations no -> yes"
+        ],
+        "previous_updated_date": "2026-12-21T08:06:30.353-05:00",
+        "updated_date": "2026-12-22T05:32:31.275-05:00"
+      }
+    ],
+    "metadata_only_updates": [],
+    "removed_posts": [],
+    "counts": {
+      "new": 0,
+      "updated": 2,
+      "metadata_only_updates": 0,
+      "removed": 0
+    }
+  },
+  "files": {
+    "/workspace/african-gourmet-dataset/data/african_gourmet_posts.json": 3332138,
+    "/workspace/african-gourmet-dataset/data/african_gourmet_posts.csv": 1110856,
+    "/workspace/african-gourmet-dataset/README.md": 17253,
+    "/workspace/african-gourmet-dataset/data/README.md": 17253
+  }
+}

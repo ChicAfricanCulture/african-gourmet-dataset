@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "The African Gourmet Archival Dataset (2009–Present)"
+abstract: >-
+  A complete, structured archive of every published post on The African Gourmet
+  (https://www.theafricangourmet.com), an independent blog by Ivy Newton that combines
+  recipes with food anthropology, culinary history, sensory and embodied knowledge,
+  oral tradition, ecology, and inquiry into archival absence and power over African
+  foodways. Built from the public Blogger feed for long-term research and refreshed weekly.
+authors:
+  - family-names: Newton
+    given-names: Ivy
+repository-code: "https://github.com/ChicAfricanCulture/african-gourmet-dataset"
+url: "https://www.theafricangourmet.com"
+date-released: "2026-12-22"
+keywords:
+  - African food
+  - African foodways
+  - culinary heritage
+  - food anthropology
+  - web archive
+  - dataset
