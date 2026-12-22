@@ -1,4 +1,2 @@
-probe
-A: &amp; B: " C: &lt; D: &gt;
-E: &AMP; F: &Amp; G: &#38; H: &#x26; I: ' J: bare & end
-K: </script> L: <b>x</b>
+probe2
+1: &amp;quot; 2: &amp;amp;quot; 3: &#34; 4: &QUOT; 5: ' 6: &#34; 7: &quot 8: &amp;apos;
