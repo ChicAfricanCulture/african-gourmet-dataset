@@ -1,0 +1,16 @@
+name: Check links
+on:
+  workflow_dispatch:   # runs only when someone starts it
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install beautifulsoup4==4.15.0 requests
+      - run: python scripts/check_links.py
