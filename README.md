@@ -8,7 +8,7 @@ research on African culinary heritage and foodways.
 
 The African Gourmet is not a conventional recipe blog. It is an independent archive, written by Ivy Newton, that combines recipes with food anthropology, culinary history, sensory and embodied knowledge, oral tradition, ecology, and inquiry into archival absence and power over African foodways. Readers should treat it as a corpus of cultural and historical writing about African food, not only as a collection of recipes.
 
-* Last refresh (UTC): **2026-12-25T01:03:17Z**
+* Last refresh (UTC): **2026-12-25T01:05:39Z**
 * Posts captured: **128** of **128** reported by the feed (`openSearch$totalResults`); match: **yes**
 * Date range (published): **2009-03-01** to **2026-12-24**
 * Words (plain text): total **155,524**, mean **1,215.0**, median **966.0**
