@@ -660,10 +660,18 @@ _FOOD_PATTERNS = {
 }
 
 
+# Broad "kind of food" labels sort posts into groups. They name a group, not what is in the
+# dish, so they are not evidence that a post is about fish, beans, soup or tea.
+GROUP_LABELS = {
+    "breads and porridges", "swallows and staples", "soups and stews", "vegetables and beans",
+    "fruits and seeds", "drinks and teas", "meat and fish", "sweets", "seasonings and kitchen skills",
+}
+
+
 def ingredient_mentions(title: str, labels: list[str], body: str, top_n: int = 25) -> list[str]:
     """Notable ingredients/dishes: named in title or labels, or mentioned >= 2 times in the
     body and at >= 10% of the most frequent lexicon term. Ordered by prominence."""
-    lab = " | ".join(labels)
+    lab = " | ".join(l for l in labels if l.lower() not in GROUP_LABELS)
     hits = []
     for canon, pat in _FOOD_PATTERNS.items():
         in_title = bool(pat.search(title))
@@ -1703,9 +1711,9 @@ Each list gives `post_id`, `title`, `url` (and the detected changes). The diff i
   "Related on The African Gourmet" boxes, "If this caught your interest…" bridge lines,
   "Play & learn" game links, "Part of:" series lines and terms-of-use notices. Paragraph and
   heading breaks are kept as blank lines; HTML entities are decoded; whitespace is normalised.
-* **Duplicated body:** the December 2026 Comorian post contains its article body twice in the feed
-  (and on the live page). The duplicate block is removed before computing text, word, image and
-  link fields (`duplicate_blocks_removed` = 1 for that post); the raw HTML is untouched.
+* **Duplicated body:** in the first refresh (December 22, 2026) the Comorian post contained its article
+  body twice. The post has since been fixed on the blog, so `duplicate_blocks_removed` is now 0. The
+  script still checks for repeated blocks before computing text, word, image and link fields.
 * **Change detection:** `content_sha256` is the SHA-256 of `full_html_content`;
   `plain_text_sha256` is the SHA-256 of `plain_text_content`.
 

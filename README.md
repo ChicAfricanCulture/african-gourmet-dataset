@@ -8,11 +8,11 @@ research on African culinary heritage and foodways.
 
 The African Gourmet is not a conventional recipe blog. It is an independent archive, written by Ivy Newton, that combines recipes with food anthropology, culinary history, sensory and embodied knowledge, oral tradition, ecology, and inquiry into archival absence and power over African foodways. Readers should treat it as a corpus of cultural and historical writing about African food, not only as a collection of recipes.
 
-* Last refresh (UTC): **2026-12-22T10:48:35Z**
-* Posts captured: **123** of **123** reported by the feed (`openSearch$totalResults`); match: **yes**
-* Date range (published): **2009-03-01** to **2026-12-19**
-* Words (plain text): total **139,317**, mean **1,132.7**, median **962**
-* Posts by decade: 2000s: 6, 2010s: 72, 2020s: 45
+* Last refresh (UTC): **2026-12-25T01:03:17Z**
+* Posts captured: **128** of **128** reported by the feed (`openSearch$totalResults`); match: **yes**
+* Date range (published): **2009-03-01** to **2026-12-24**
+* Words (plain text): total **155,524**, mean **1,215.0**, median **966.0**
+* Posts by decade: 2000s: 6, 2010s: 74, 2020s: 48
 
 ## Files (all in `data/`)
 
@@ -61,9 +61,9 @@ Each list gives `post_id`, `title`, `url` (and the detected changes). The diff i
   "Related on The African Gourmet" boxes, "If this caught your interest…" bridge lines,
   "Play & learn" game links, "Part of:" series lines and terms-of-use notices. Paragraph and
   heading breaks are kept as blank lines; HTML entities are decoded; whitespace is normalised.
-* **Duplicated body:** the December 2026 Comorian post contains its article body twice in the feed
-  (and on the live page). The duplicate block is removed before computing text, word, image and
-  link fields (`duplicate_blocks_removed` = 1 for that post); the raw HTML is untouched.
+* **Duplicated body:** in the first refresh (December 22, 2026) the Comorian post contained its article
+  body twice. The post has since been fixed on the blog, so `duplicate_blocks_removed` is now 0. The
+  script still checks for repeated blocks before computing text, word, image and link fields.
 * **Change detection:** `content_sha256` is the SHA-256 of `full_html_content`;
   `plain_text_sha256` is the SHA-256 of `plain_text_content`.
 
@@ -157,29 +157,29 @@ final scholarly classification; review them before using them as variables.
 | theme_id | Name | Definition | Posts |
 |---|---|---|---|
 | `sensory_and_embodied_knowledge` | Sensory and embodied knowledge | Posts where smell, taste, texture, sound, touch or bodily rhythm are treated as a form of knowledge or evidence, not just as recipe description. | 14 |
-| `archival_absence_and_silences` | Archival absence, silences and the unseen | Posts that treat what records, media or attention leave out—unrecorded meals, undocumented experience, invisible or unseen labor, knowledge that disappeared—as something to study. | 12 |
-| `representation_misreading_and_spectacle` | Representation, misreading, myth-busting and spectacle | Posts that correct myths or confusions about African foods, question outsider or colonial framings, or examine how African people and foods have been displayed as spectacle. | 9 |
-| `womens_labor_and_gender` | Women's labor, gender and the hands behind food | Posts where women's farming, gathering, processing, trading, brewing or cooking labor—or gender roles in food—is a substantial subject. | 15 |
-| `trade_migration_and_diaspora` | Trade, migration, crop journeys and the African diaspora | Posts that follow foods, crops or people along trade routes, across oceans, or into diaspora communities, and show how exchange shaped African kitchens. | 30 |
+| `archival_absence_and_silences` | Archival absence, silences and the unseen | Posts that treat what records, media or attention leave out—unrecorded meals, undocumented experience, invisible or unseen labor, knowledge that disappeared—as something to study. | 14 |
+| `representation_misreading_and_spectacle` | Representation, misreading, myth-busting and spectacle | Posts that correct myths or confusions about African foods, question outsider or colonial framings, or examine how African people and foods have been displayed as spectacle. | 11 |
+| `womens_labor_and_gender` | Women's labor, gender and the hands behind food | Posts where women's farming, gathering, processing, trading, brewing or cooking labor—or gender roles in food—is a substantial subject. | 18 |
+| `trade_migration_and_diaspora` | Trade, migration, crop journeys and the African diaspora | Posts that follow foods, crops or people along trade routes, across oceans, or into diaspora communities, and show how exchange shaped African kitchens. | 31 |
 | `land_ecology_and_indigenous_crops` | Land, ecology, climate and indigenous crops | Posts centered on how land, soils, seasons, climate, wild species or indigenous and drought-adapted crops shape what people grow, gather and eat. | 16 |
-| `fermentation_preservation_and_craft` | Fermentation, preservation and craft technique | Posts whose subject is a fermentation, brewing, distilling, pickling, drying or other preservation or craft process and the knowledge behind it. | 15 |
-| `ceremony_ritual_hospitality_and_the_sacred` | Ceremony, ritual, hospitality, belief and the sacred | Posts about food in festivals, weddings, funerals, Ramadan, offerings, blessings, hospitality and spiritual or cosmological understandings of food and land. | 22 |
-| `scarcity_hunger_and_resilience` | Scarcity, hunger, hardship and resilience | Posts about hunger, famine, drought, poverty or shortage, and the ways people, crops and communities adapt or endure. | 11 |
-| `oral_tradition_memory_names_and_language` | Oral tradition, memory, storytelling, names and language | Posts that carry food knowledge in words: folktales, proverbs, oral tradition, personal and family memory, and sustained attention to what foods are called, food vocabulary, and how food categories are defined. | 17 |
+| `fermentation_preservation_and_craft` | Fermentation, preservation and craft technique | Posts whose subject is a fermentation, brewing, distilling, pickling, drying or other preservation or craft process and the knowledge behind it. | 16 |
+| `ceremony_ritual_hospitality_and_the_sacred` | Ceremony, ritual, hospitality, belief and the sacred | Posts about food in festivals, weddings, funerals, Ramadan, offerings, blessings, hospitality and spiritual or cosmological understandings of food and land. | 24 |
+| `scarcity_hunger_and_resilience` | Scarcity, hunger, hardship and resilience | Posts about hunger, famine, drought, poverty or shortage, and the ways people, crops and communities adapt or endure. | 13 |
+| `oral_tradition_memory_names_and_language` | Oral tradition, memory, storytelling, names and language | Posts that carry food knowledge in words: folktales, proverbs, oral tradition, personal and family memory, and sustained attention to what foods are called, food vocabulary, and how food categories are defined. | 19 |
 | `discarded_devalued_and_resourceful_foods` | Discarded, devalued and resourceful foods | Posts that reclaim parts others throw away—seeds, leaves, offal, feet, plants dismissed as weeds—or celebrate cooking that wastes nothing. | 7 |
 | `health_illness_healing_and_care` | Health, illness, healing and food as care | Posts where health, illness, disability, medicine or recovery is central: medicinal plants, feeding the sick, disability and food access, or harm from remedies. | 6 |
 | `power_colonialism_institutions_and_access` | Power over food: colonialism, slavery, conflict and institutions | Posts about how power decides what people eat: colonial rule, the slave trade and plantations, war and landmines, prisons, state policy, peacekeeping and aid, and the institutions that control access to food. | 15 |
 | `food_sovereignty_seeds_and_ownership` | Food sovereignty, seeds and who owns food | Posts asking who controls seeds, crops, definitions or production—seed saving, propagation, patents, cooperatives and a community's freedom to reproduce its food. | 4 |
 
-Coverage in this build: **99 of 123** posts carry at least one research theme. **24** posts carry none. These are straightforward recipe, ingredient and how-to explainer posts that have no conceptual theme by design; they are already classified by `content_type` (`recipe`, `technique`, `ingredient_profile`), so an empty `research_themes` does not mean a post is unclassified.
+Coverage in this build: **104 of 128** posts carry at least one research theme. **24** posts carry none. These are straightforward recipe, ingredient and how-to explainer posts that have no conceptual theme by design; they are already classified by `content_type` (`recipe`, `technique`, `ingredient_profile`), so an empty `research_themes` does not mean a post is unclassified.
 
 ## Snapshot statistics (last refresh)
 
-* Most common labels: South Africa (11), African Recipes (8), African food (6), African food history (6), Cassava (5), Nigeria (5), Tanzania (5), Vegetarian (5), African cuisine (4), Rice (4), Women (4), African history (4), Senegal (4), East Africa (4), Kenya (4), Ethiopia (4), Uganda (4), Food History (4), Traditional Drinks (4), Bananas (3)
-* Content types: recipe: 43, ingredient_profile: 33, cultural_foodways: 18, historical: 13, essay: 12, field_notes: 2, technique: 2
-* Geographic coverage: Pan-African (41), South Africa (10), West Africa (7), Nigeria (4), Southern Africa (3), Liberia (3), Senegal (3), Egypt (3), Sudan (3), Uganda (2), Ghana (2), Tanzania (2), African Diaspora (2), Republic of the Congo (2), Ethiopia (2), Zambia (2), Comoros (1), Angola (1), The Gambia (1), Bara (1), Cabo Verde (1), Karamojong & Maasai (1), Zanzibar (1), Igbo (1), (unclear) (1), Ethiopia & Kenya (1), Zimbabwe (1), Senegal & Sudan (1), Somalia (1), Swahili (1)
-* Most frequent ingredients/dishes: pepper/chili (31), stew (27), salt (26), onion (25), rice (19), maize/corn (18), tomato (17), garlic (16), cassava (15), fermentation (15), beans (14), chicken (12), butter/ghee (12), sugar (12), milk (11)
-* Posts with images: 122 (231 images); with recipe signals: 69; with external links: 117; with citations/references: 117; updated more than 24 h after publishing: 123.
+* Most common labels: Recipes (51), Across Africa (36), West Africa (31), Food History (24), Southern Africa (20), East Africa (19), Soups and Stews (16), Drinks and Teas (15), Farming and Land (15), Meat and Fish (15), Vegetables and Beans (12), Swallows and Staples (12), Seasonings and Kitchen Skills (12), South Africa (11), Health and Safety (11), African food history (9), African Diaspora (9), Food and Power (9), Faith and Folklore (8), African Recipes (8)
+* Content types: recipe: 44, ingredient_profile: 33, cultural_foodways: 19, essay: 15, historical: 13, field_notes: 2, technique: 2
+* Geographic coverage: Pan-African (31), West Africa (13), South Africa (10), African Diaspora (9), Nigeria (4), Southern Africa (4), Liberia (3), Senegal (3), Egypt (3), Sudan (3), Uganda (2), Ghana (2), Tanzania (2), Republic of the Congo (2), Ethiopia (2), Zambia (2), Comoros (1), Angola (1), The Gambia (1), Bara (1), Cabo Verde (1), Karamojong & Maasai (1), Zanzibar (1), Igbo (1), Ethiopia & Kenya (1), East Africa (1), Zimbabwe (1), Senegal & Sudan (1), Somalia (1), Swahili (1)
+* Most frequent ingredients/dishes: pepper/chili (32), stew (28), onion (27), salt (27), maize/corn (20), rice (19), tomato (18), beans (16), garlic (16), fermentation (16), cassava (15), sugar (14), milk (13), bread (12), chicken (12)
+* Posts with images: 126 (236 images); with recipe signals: 71; with external links: 123; with citations/references: 122; updated more than 24 h after publishing: 127.
 
 ## Longevity notes
 
