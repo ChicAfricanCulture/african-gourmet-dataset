@@ -8,7 +8,7 @@ research on African culinary heritage and foodways.
 
 The African Gourmet is not a conventional recipe blog. It is an independent archive, written by Ivy Newton, that combines recipes with food anthropology, culinary history, sensory and embodied knowledge, oral tradition, ecology, and inquiry into archival absence and power over African foodways. Readers should treat it as a corpus of cultural and historical writing about African food, not only as a collection of recipes.
 
-* Last refresh (UTC): **2026-12-28T14:32:35Z**
+* Last refresh (UTC): **2026-12-28T21:40:46Z**
 * Posts captured: **130** of **130** reported by the feed (`openSearch$totalResults`); match: **yes**
 * Date range (published): **2009-03-01** to **2026-12-27**
 * Words (plain text): total **158,426**, mean **1,218.7**, median **966.0**
@@ -61,9 +61,9 @@ Each list gives `post_id`, `title`, `url` (and the detected changes). The diff i
   "Related on The African Gourmet" boxes, "If this caught your interest…" bridge lines,
   "Play & learn" game links, "Part of:" series lines and terms-of-use notices. Paragraph and
   heading breaks are kept as blank lines; HTML entities are decoded; whitespace is normalised.
-* **Duplicated body:** the December 2026 Comorian post contains its article body twice in the feed
-  (and on the live page). The duplicate block is removed before computing text, word, image and
-  link fields (`duplicate_blocks_removed` = 1 for that post); the raw HTML is untouched.
+* **Duplicated body:** in the first refresh (December 22, 2026) the Comorian post contained its article
+  body twice. The post has since been fixed on the blog, so `duplicate_blocks_removed` is now 0. The
+  script still checks for repeated blocks before computing text, word, image and link fields.
 * **Change detection:** `content_sha256` is the SHA-256 of `full_html_content`;
   `plain_text_sha256` is the SHA-256 of `plain_text_content`.
 
@@ -178,7 +178,7 @@ Coverage in this build: **105 of 130** posts carry at least one research theme. 
 * Most common labels: Recipes (52), Across Africa (36), West Africa (31), Food History (24), Southern Africa (21), East Africa (19), Soups and Stews (16), Drinks and Teas (15), Farming and Land (15), Meat and Fish (15), South Africa (13), Vegetables and Beans (12), Swallows and Staples (12), Seasonings and Kitchen Skills (12), Health and Safety (11), African food history (10), African Diaspora (9), Food and Power (9), Faith and Folklore (8), African Recipes (8)
 * Content types: recipe: 45, ingredient_profile: 33, cultural_foodways: 19, essay: 16, historical: 13, field_notes: 2, technique: 2
 * Geographic coverage: Pan-African (32), West Africa (13), South Africa (11), African Diaspora (9), Nigeria (4), Southern Africa (4), Liberia (3), Senegal (3), Egypt (3), Sudan (3), Uganda (2), Ghana (2), Tanzania (2), Republic of the Congo (2), Ethiopia (2), Zambia (2), Comoros (1), Angola (1), The Gambia (1), Bara (1), Cabo Verde (1), Karamojong & Maasai (1), Zanzibar (1), Igbo (1), Ethiopia & Kenya (1), East Africa (1), Zimbabwe (1), Senegal & Sudan (1), Somalia (1), Swahili (1)
-* Most frequent ingredients/dishes: stew (33), pepper/chili (32), onion (27), salt (27), beans (25), fish (24), soup (22), maize/corn (21), rice (21), tomato (18), cassava (16), garlic (16), fermentation (16), bread (14), milk (14)
+* Most frequent ingredients/dishes: pepper/chili (32), stew (28), onion (27), salt (27), maize/corn (22), rice (21), tomato (18), beans (17), cassava (16), garlic (16), fermentation (16), bread (14), milk (14), sugar (14), butter/ghee (13)
 * Posts with images: 128 (240 images); with recipe signals: 72; with external links: 125; with citations/references: 123; updated more than 24 h after publishing: 127.
 
 ## Longevity notes
