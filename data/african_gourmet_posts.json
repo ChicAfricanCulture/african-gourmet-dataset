@@ -3,12 +3,12 @@
     "dataset_title": "The African Gourmet (theafricangourmet.com) - complete post dataset",
     "scope_and_nature_of_corpus": "The African Gourmet is not a conventional recipe blog. It is an independent archive, written by Ivy Newton, that combines recipes with food anthropology, culinary history, sensory and embodied knowledge, oral tradition, ecology, and inquiry into archival absence and power over African foodways. Readers should treat it as a corpus of cultural and historical writing about African food, not only as a collection of recipes.",
     "schema_version": "2.1",
-    "generated_at_utc": "2026-12-25T01:05:39Z",
+    "generated_at_utc": "2026-12-28T14:32:35Z",
     "source_feed": "https://www.theafricangourmet.com/feeds/posts/default?alt=json&max-results=200",
     "blog_url": "https://www.theafricangourmet.com/",
     "blog_title": "The African Gourmet",
-    "feed_total_results": 128,
-    "posts_captured": 128,
+    "feed_total_results": 130,
+    "posts_captured": 130,
     "count_matches_feed": true,
     "fetch": {
       "requests": 3,
@@ -25,8 +25,8 @@
         {
           "method": "start-index",
           "start_index": 124,
-          "returned": 5,
-          "new": 5
+          "returned": 7,
+          "new": 7
         }
       ],
       "notes": []
@@ -51,19 +51,19 @@
       "duplicate_block_rule": "top-level block >=800 chars with >=0.9 word-set Jaccard similarity to an earlier block"
     },
     "summary": {
-      "posts": 128,
+      "posts": 130,
       "earliest_published": "2009-03-01T12:00:00.000-05:00",
-      "latest_published": "2026-12-24T16:00:00.000-05:00",
-      "word_count_total": 155524,
-      "word_count_mean": 1215.0,
+      "latest_published": "2026-12-27T09:00:00.000-05:00",
+      "word_count_total": 158426,
+      "word_count_mean": 1218.7,
       "word_count_median": 966.0,
       "word_count_min": 524,
       "word_count_max": 6018,
-      "unique_labels": 344,
+      "unique_labels": 346,
       "top_20_labels": [
         {
           "label": "Recipes",
-          "posts": 51
+          "posts": 52
         },
         {
           "label": "Across Africa",
@@ -79,7 +79,7 @@
         },
         {
           "label": "Southern Africa",
-          "posts": 20
+          "posts": 21
         },
         {
           "label": "East Africa",
@@ -102,6 +102,10 @@
           "posts": 15
         },
         {
+          "label": "South Africa",
+          "posts": 13
+        },
+        {
           "label": "Vegetables and Beans",
           "posts": 12
         },
@@ -114,16 +118,12 @@
           "posts": 12
         },
         {
-          "label": "South Africa",
-          "posts": 11
-        },
-        {
           "label": "Health and Safety",
           "posts": 11
         },
         {
           "label": "African food history",
-          "posts": 9
+          "posts": 10
         },
         {
           "label": "African Diaspora",
@@ -159,26 +159,26 @@
         "2023": 7,
         "2024": 3,
         "2025": 9,
-        "2026": 24
+        "2026": 26
       },
       "posts_by_decade": {
         "2000s": 6,
         "2010s": 74,
-        "2020s": 48
+        "2020s": 50
       },
       "content_type_breakdown": {
-        "recipe": 44,
+        "recipe": 45,
         "ingredient_profile": 33,
         "cultural_foodways": 19,
-        "essay": 15,
+        "essay": 16,
         "historical": 13,
         "field_notes": 2,
         "technique": 2
       },
       "geographic_coverage": {
-        "Pan-African": 31,
+        "Pan-African": 32,
         "West Africa": 13,
-        "South Africa": 10,
+        "South Africa": 11,
         "African Diaspora": 9,
         "Nigeria": 4,
         "Southern Africa": 4,
@@ -228,12 +228,12 @@
       },
       "top_25_ingredients_or_dishes": [
         {
-          "term": "pepper/chili",
-          "posts": 32
+          "term": "stew",
+          "posts": 33
         },
         {
-          "term": "stew",
-          "posts": 28
+          "term": "pepper/chili",
+          "posts": 32
         },
         {
           "term": "onion",
@@ -244,19 +244,31 @@
           "posts": 27
         },
         {
+          "term": "beans",
+          "posts": 25
+        },
+        {
+          "term": "fish",
+          "posts": 24
+        },
+        {
+          "term": "soup",
+          "posts": 22
+        },
+        {
           "term": "maize/corn",
-          "posts": 20
+          "posts": 21
         },
         {
           "term": "rice",
-          "posts": 19
+          "posts": 21
         },
         {
           "term": "tomato",
           "posts": 18
         },
         {
-          "term": "beans",
+          "term": "cassava",
           "posts": 16
         },
         {
@@ -268,40 +280,36 @@
           "posts": 16
         },
         {
-          "term": "cassava",
-          "posts": 15
+          "term": "bread",
+          "posts": 14
+        },
+        {
+          "term": "milk",
+          "posts": 14
         },
         {
           "term": "sugar",
           "posts": 14
         },
         {
-          "term": "milk",
+          "term": "butter/ghee",
           "posts": 13
-        },
-        {
-          "term": "bread",
-          "posts": 12
         },
         {
           "term": "chicken",
           "posts": 12
         },
         {
-          "term": "butter/ghee",
-          "posts": 12
-        },
-        {
-          "term": "soup",
-          "posts": 11
-        },
-        {
-          "term": "fish",
-          "posts": 11
-        },
-        {
           "term": "sorghum",
           "posts": 11
+        },
+        {
+          "term": "groundnut/peanut",
+          "posts": 10
+        },
+        {
+          "term": "eggs",
+          "posts": 10
         },
         {
           "term": "banana",
@@ -316,24 +324,16 @@
           "posts": 9
         },
         {
-          "term": "groundnut/peanut",
-          "posts": 9
-        },
-        {
-          "term": "eggs",
-          "posts": 9
-        },
-        {
           "term": "leafy greens",
           "posts": 9
         }
       ],
-      "posts_with_images": 126,
-      "total_images": 236,
-      "posts_with_recipe_signals": 71,
-      "posts_with_recipe_markup": 66,
-      "posts_with_external_links": 123,
-      "total_external_links": 1160,
+      "posts_with_images": 128,
+      "total_images": 240,
+      "posts_with_recipe_signals": 72,
+      "posts_with_recipe_markup": 67,
+      "posts_with_external_links": 125,
+      "total_external_links": 1184,
       "total_internal_links": 203,
       "top_15_external_domains": [
         {
@@ -342,7 +342,7 @@
         },
         {
           "domain": "blogger.googleusercontent.com",
-          "posts": 35
+          "posts": 36
         },
         {
           "domain": "pmc.ncbi.nlm.nih.gov",
@@ -354,7 +354,7 @@
         },
         {
           "domain": "doi.org",
-          "posts": 13
+          "posts": 14
         },
         {
           "domain": "web.archive.org",
@@ -397,8 +397,8 @@
           "posts": 5
         }
       ],
-      "posts_with_citations_or_references": 122,
-      "total_reference_entries": 1150,
+      "posts_with_citations_or_references": 123,
+      "total_reference_entries": 1159,
       "posts_updated_after_publish": 127,
       "posts_with_embedded_video": 12,
       "posts_with_no_labels": 0,
@@ -414,31 +414,1521 @@
         "scarcity_hunger_and_resilience": 13,
         "oral_tradition_memory_names_and_language": 19,
         "discarded_devalued_and_resourceful_foods": 7,
-        "health_illness_healing_and_care": 6,
+        "health_illness_healing_and_care": 7,
         "power_colonialism_institutions_and_access": 15,
         "food_sovereignty_seeds_and_ownership": 4
       },
-      "posts_with_research_themes": 104,
-      "posts_with_no_research_themes": 24,
+      "posts_with_research_themes": 105,
+      "posts_with_no_research_themes": 25,
       "authors": {
-        "Ivy Newton": 128
+        "Ivy Newton": 130
       }
     },
     "changes_since_previous_run": {
       "previous_dataset_present": true,
-      "new_posts": [],
-      "updated_posts": [],
+      "new_posts": [
+        {
+          "post_id": "4357167068038595034",
+          "title": "The Foodways We Didn't Think to Document: What Children in Orphanages Actually Eat",
+          "url": "https://www.theafricangourmet.com/2026/12/the-foodways-we-didnt-think-to-document.html"
+        },
+        {
+          "post_id": "6402458986748151665",
+          "title": "South African Mealie Bread (Mieliebrood) From a Box of Cornbread Mix",
+          "url": "https://www.theafricangourmet.com/2026/12/how-box-of-jiffy-corn-muffin-mix-makes.html"
+        },
+        {
+          "post_id": "2511307712075963667",
+          "title": "Who Listens to the Children? What the Children of Mothers Who Sell Sex Eat, and How They Are Fed",
+          "url": "https://www.theafricangourmet.com/2026/12/who-listens-to-children-what-children.html"
+        },
+        {
+          "post_id": "5916935102770586045",
+          "title": "The Orishas at the Table: Àkàrà, Acarajé, and the Food of the Atlantic World",
+          "url": "https://www.theafricangourmet.com/2026/12/the-orishas-at-table-akara-acaraje-and.html"
+        },
+        {
+          "post_id": "6697160251042860528",
+          "title": "Beyond Starving Africa: Obesity, Processed Food, and the Body Debate Across 54 Countries",
+          "url": "https://www.theafricangourmet.com/2020/10/percent-of-fat-people-in-africa.html"
+        },
+        {
+          "post_id": "4534499758654555639",
+          "title": "Sex Work in Africa: What Mothers Who Sell Sex Say About Food, Children, and the Law",
+          "url": "https://www.theafricangourmet.com/2026/12/african-countries-prostitution-buying.html"
+        },
+        {
+          "post_id": "1603162173531546782",
+          "title": "Legal Drinking Age in Africa: 54 Countries and the Brew at Home",
+          "url": "https://www.theafricangourmet.com/2015/08/legal-drinking-age-in-africa.html"
+        }
+      ],
+      "updated_posts": [
+        {
+          "post_id": "8265986377959296958",
+          "title": "Comorian Food: M'tsolola, Pilao and the Grand Marriage Feast",
+          "url": "https://www.theafricangourmet.com/2026/12/comorian-food-mtsolola-pilao-and-grand.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:00:27.516-05:00",
+          "updated_date": "2026-12-24T19:51:31.986-05:00"
+        },
+        {
+          "post_id": "5666129285475464691",
+          "title": "Amasi Without the Cow: A question of belonging, propagation, and empty definitions",
+          "url": "https://www.theafricangourmet.com/2026/12/is-amasi-still-african-if-milk-never.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-19T16:23:59.825-05:00",
+          "updated_date": "2026-12-24T19:51:31.989-05:00"
+        },
+        {
+          "post_id": "2177800322136936213",
+          "title": "Drying Cerasee Leaves for Tea: Field Notes from a Florida Yard",
+          "url": "https://www.theafricangourmet.com/2026/12/drying-cerasee-leaves-for-tea-field.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T09:04:19.668-05:00",
+          "updated_date": "2026-12-24T19:51:43.975-05:00"
+        },
+        {
+          "post_id": "5260874176094695266",
+          "title": "When the Soil Becomes the Enemy: Farming in the Landmine Fields of Angola",
+          "url": "https://www.theafricangourmet.com/2026/12/when-soil-becomes-enemy-farming-in.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-11T19:26:03.948-05:00",
+          "updated_date": "2026-12-24T19:51:43.977-05:00"
+        },
+        {
+          "post_id": "8724441342182230001",
+          "title": "Domoda: The Gambia's Peanut Stew, From the Shell to the Cook's Pot",
+          "url": "https://www.theafricangourmet.com/2026/12/domoda-gambias-peanut-stew-from-shell.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 2255 -> 2259",
+            "labels_changed",
+            "reference_count 33 -> 34"
+          ],
+          "previous_updated_date": "2026-12-22T04:00:57.401-05:00",
+          "updated_date": "2026-12-24T19:51:44.016-05:00"
+        },
+        {
+          "post_id": "4709945369438012624",
+          "title": "From the Exhibition to Viral Feed: Turning Food Into Spectacle",
+          "url": "https://www.theafricangourmet.com/2026/12/from-exhibition-to-viral-feed-turning.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-13T20:55:43.224-05:00",
+          "updated_date": "2026-12-24T19:51:43.687-05:00"
+        },
+        {
+          "post_id": "3202218582459883815",
+          "title": "Among the Bara, Zebu is for the Special Days, Not the Everyday Pot",
+          "url": "https://www.theafricangourmet.com/2026/12/among-bara-zebu-is-for-big-days-not.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:48:07.326-05:00",
+          "updated_date": "2026-12-24T19:51:56.017-05:00"
+        },
+        {
+          "post_id": "5909143230651224394",
+          "title": "Cachupa: Cabo Verde's National Corn and Bean Stew, From the Field to the Cook's Pot",
+          "url": "https://www.theafricangourmet.com/2026/11/cachupa-cabo-verdes-national-corn-and.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:48:44.142-05:00",
+          "updated_date": "2026-12-24T19:51:56.024-05:00"
+        },
+        {
+          "post_id": "5302105444138276516",
+          "title": "Why Some Maasai and Karamojong Herders Drink Blood and Milk",
+          "url": "https://www.theafricangourmet.com/2026/11/why-some-maasai-and-karamojong-herders.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:49:16.710-05:00",
+          "updated_date": "2026-12-24T19:51:56.024-05:00"
+        },
+        {
+          "post_id": "3343863781115540966",
+          "title": "The Unseen Hands Behind a Cup of Hibiscus Tea (Plus a Bissap Recipe)",
+          "url": "https://www.theafricangourmet.com/2026/11/the-unseen-hands-behind-crimson-cup.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T00:42:14.329-05:00",
+          "updated_date": "2026-12-24T19:51:56.115-05:00"
+        },
+        {
+          "post_id": "3478960911216370462",
+          "title": "What Do You Feed Someone With Ebola? Inside the Acute Care and Recovery Diet",
+          "url": "https://www.theafricangourmet.com/2026/11/what-do-you-feed-someone-with-ebola.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T20:06:26.096-05:00",
+          "updated_date": "2026-12-24T19:52:08.482-05:00"
+        },
+        {
+          "post_id": "1804035527631382560",
+          "title": "From Yam Stakes to Space Gardens: What African Trellises Teach",
+          "url": "https://www.theafricangourmet.com/2026/02/trellis-space-gardening-technology.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:23:07.927-05:00",
+          "updated_date": "2026-12-24T19:52:08.476-05:00"
+        },
+        {
+          "post_id": "7843037594733858542",
+          "title": "Indigenous Names and Knowledge of Cocoyam (Taro) in Africa",
+          "url": "https://www.theafricangourmet.com/2026/03/cocoyam-ancestral-root-indigenous-names.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:55:55.653-05:00",
+          "updated_date": "2026-12-24T19:52:08.482-05:00"
+        },
+        {
+          "post_id": "3580960096947666868",
+          "title": "Wood Ash Water in Cooking: An Old African Way to Soften Beans",
+          "url": "https://www.theafricangourmet.com/2026/01/protocol-of-ash-alkaline-food-technology.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 1446 -> 1444",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T09:02:00.843-05:00",
+          "updated_date": "2026-12-24T19:52:08.587-05:00"
+        },
+        {
+          "post_id": "7050156807531114744",
+          "title": "The Hard History of Zanzibar Cloves, Told by a Swahili Proverb",
+          "url": "https://www.theafricangourmet.com/2026/01/adhabu-ya-kaburi-zanzibar-clove-system.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T22:00:36.751-05:00",
+          "updated_date": "2026-12-24T19:52:22.073-05:00"
+        },
+        {
+          "post_id": "8900104691711502923",
+          "title": "How the Forbidden Fruit Story Met African Food Traditions",
+          "url": "https://www.theafricangourmet.com/2026/01/imported-eden-indigenous-abundance-african-food-narratives.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:57:24.722-05:00",
+          "updated_date": "2026-12-24T19:52:22.103-05:00"
+        },
+        {
+          "post_id": "5615713629500577773",
+          "title": "The Fisherwomen of the Dawn: Nigerian Canoe Fishing, Cane Poles and Fish Stews",
+          "url": "https://www.theafricangourmet.com/2026/02/nigerian-fishing-lake-canoe-dawn.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T00:41:37.040-05:00",
+          "updated_date": "2026-12-24T19:52:20.649-05:00"
+        },
+        {
+          "post_id": "2103656346921886847",
+          "title": "What an Igbo Seed Yam Can Teach Us About Lab-Grown Organs",
+          "url": "https://www.theafricangourmet.com/2026/02/biotech-harvest-seed-sovereignty-organ-era.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:21:18.262-05:00",
+          "updated_date": "2026-12-24T19:52:22.073-05:00"
+        },
+        {
+          "post_id": "2199231966372701745",
+          "title": "Mango Leaf Tea: How to Dry Mango Leaves and Brew Them",
+          "url": "https://www.theafricangourmet.com/2026/03/dried-mango-leaf-tea-mangifera-indica.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T09:02:24.976-05:00",
+          "updated_date": "2026-12-24T19:52:34.078-05:00"
+        },
+        {
+          "post_id": "184548646557162680",
+          "title": "How Mansa Musa's Caravan Was Fed: Millet, Salt, Dates and the 60,000 Question",
+          "url": "https://www.theafricangourmet.com/2026/01/orchestrated-provisioning-mansa-musa-sahelian-food-empire.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T00:59:33.642-05:00",
+          "updated_date": "2026-12-24T19:52:36.835-05:00"
+        },
+        {
+          "post_id": "2803561025790522238",
+          "title": "The Farm Terraces of Ethiopia's Konso and Kenya's Marakwet",
+          "url": "https://www.theafricangourmet.com/2026/01/terraces-before-rockets-indigenous-african-farming-space-agriculture.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T00:50:15.261-05:00",
+          "updated_date": "2026-12-24T19:52:36.936-05:00"
+        },
+        {
+          "post_id": "2550620584796048234",
+          "title": "How Wire, Cloth and Beads Fed Stanley's Search for Livingstone",
+          "url": "https://www.theafricangourmet.com/2026/01/stanley-livingstone-expedition-trade-faq-wire-cloth-beads.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T00:44:58.232-05:00",
+          "updated_date": "2026-12-24T19:52:35.479-05:00"
+        },
+        {
+          "post_id": "7190642043128201171",
+          "title": "Mopane Worms: Southern Africa's Protein-Rich Edible Caterpillar",
+          "url": "https://www.theafricangourmet.com/2025/12/10-ancient-african-proteins-my.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 834 -> 813",
+            "labels_changed",
+            "reference_count 3 -> 1"
+          ],
+          "previous_updated_date": "2026-12-07T00:45:30.914-05:00",
+          "updated_date": "2026-12-24T19:52:46.710-05:00"
+        },
+        {
+          "post_id": "7833835009485459889",
+          "title": "How Polio Survivors in Kano, Nigeria Struggle to Reach Food",
+          "url": "https://www.theafricangourmet.com/2025/11/kano-polio-disability-food-access.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T00:44:31.440-05:00",
+          "updated_date": "2026-12-24T19:52:47.506-05:00"
+        },
+        {
+          "post_id": "5106531976843834486",
+          "title": "How UN Peacekeeping Changes What African Families Eat",
+          "url": "https://www.theafricangourmet.com/2025/11/how-un-peacekeeping-reshapes-daily-food.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-18T09:09:33.344-05:00",
+          "updated_date": "2026-12-24T19:52:49.233-05:00"
+        },
+        {
+          "post_id": "4569247298216448173",
+          "title": "Milton Obote, Uganda's Kingdoms and the Meal That Never Came",
+          "url": "https://www.theafricangourmet.com/2025/11/milton-obote-abolished-ugandas-kingdoms.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:00:03.723-05:00",
+          "updated_date": "2026-12-24T19:52:47.684-05:00"
+        },
+        {
+          "post_id": "2525398770326652791",
+          "title": "Medicinal Tree Barks of West Africa: Old Remedies, New Risks",
+          "url": "https://www.theafricangourmet.com/2025/10/medicinal-barks-of-west-africa-natural.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:00:36.857-05:00",
+          "updated_date": "2026-12-24T19:52:58.842-05:00"
+        },
+        {
+          "post_id": "6545205981785408039",
+          "title": "The Kitchen Groove: How Rhythm Teaches West African Cooking",
+          "url": "https://www.theafricangourmet.com/2025/09/the-science-of-groove-how-african-music.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 577 -> 581",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:01:12.131-05:00",
+          "updated_date": "2026-12-24T19:53:00.220-05:00"
+        },
+        {
+          "post_id": "3418501792872554539",
+          "title": "Water Quality for Cooking: Why the Water in Your Pot Matters",
+          "url": "https://www.theafricangourmet.com/2025/01/how-space-technology-is-revolutionizing.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:08:02.206-05:00",
+          "updated_date": "2026-12-24T19:53:00.219-05:00"
+        },
+        {
+          "post_id": "1869063062185933950",
+          "title": "Indigenous Mathematics of the Hunt in Southern Africa",
+          "url": "https://www.theafricangourmet.com/2025/01/africa-could-you-fit-your-state-inside.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:31:06.327-05:00",
+          "updated_date": "2026-12-24T19:53:01.623-05:00"
+        },
+        {
+          "post_id": "6090804544247722893",
+          "title": "Ghanaian Meat Pie Recipe: More Than the African Hot Pocket",
+          "url": "https://www.theafricangourmet.com/2025/01/ghanaian-meat-pies-air-fryer-african.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:02:21.601-05:00",
+          "updated_date": "2026-12-24T19:53:10.023-05:00"
+        },
+        {
+          "post_id": "4300231420321454604",
+          "title": "How Tanzania's Ujamaa Villages Changed Family Food and Farms",
+          "url": "https://www.theafricangourmet.com/2024/12/nyerere-cancelled-african-tribes-in.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:09:15.848-05:00",
+          "updated_date": "2026-12-24T19:53:12.069-05:00"
+        },
+        {
+          "post_id": "2327537572355555226",
+          "title": "Cooking Vegetable Leaves: Carrot Tops, Beet Greens and More",
+          "url": "https://www.theafricangourmet.com/2024/12/forgotten-superfoods-unlocking-power-of.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:36:50.985-05:00",
+          "updated_date": "2026-12-24T19:53:11.226-05:00"
+        },
+        {
+          "post_id": "7642229657719604028",
+          "title": "African Nova Scotian Food Culture: Salt Cod, Chow-Chow and 240 Years of Black Cooking in Canada",
+          "url": "https://www.theafricangourmet.com/2024/12/african-nova-scotia-food-culture.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:40:03.651-05:00",
+          "updated_date": "2026-12-24T19:53:12.408-05:00"
+        },
+        {
+          "post_id": "7738145258415356140",
+          "title": "Cassava's Journey to Africa: The Root That Can Poison or Feed",
+          "url": "https://www.theafricangourmet.com/2023/11/cassava-journey-to-africa.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:09:55.613-05:00",
+          "updated_date": "2026-12-24T19:53:22.386-05:00"
+        },
+        {
+          "post_id": "5221903446903066199",
+          "title": "What Grows at the Desert’s Edge: Food in Africa’s Drylands",
+          "url": "https://www.theafricangourmet.com/2023/10/life-on-edge-understanding-subdesert.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 802 -> 792",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:19:00.997-05:00",
+          "updated_date": "2026-12-24T19:53:22.206-05:00"
+        },
+        {
+          "post_id": "5968995411230081961",
+          "title": "Pickled Eggs Are a Love Letter: A Ghanaian Fermentation Folktale",
+          "url": "https://www.theafricangourmet.com/2023/07/folklore-microbiology.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T08:03:19.838-05:00",
+          "updated_date": "2026-12-24T19:53:24.547-05:00"
+        },
+        {
+          "post_id": "6891241299585272902",
+          "title": "Ostrich Eggs with Nyimo: A Traditional Zimbabwean Snack",
+          "url": "https://www.theafricangourmet.com/2023/06/ostrich-egg-recipe-from-zimbabwe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:30:39.023-05:00",
+          "updated_date": "2026-12-24T19:53:24.872-05:00"
+        },
+        {
+          "post_id": "1075642024704297479",
+          "title": "Falafel and Hush Puppies: Two Fritters, One African Thread",
+          "url": "https://www.theafricangourmet.com/2023/06/culinary-study-of-falafel-vs-hush.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 888 -> 891",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:47:33.013-05:00",
+          "updated_date": "2026-12-24T20:00:27.933-05:00"
+        },
+        {
+          "post_id": "137932077964284979",
+          "title": "Baobabs Unbelievable Water Storage",
+          "url": "https://www.theafricangourmet.com/2023/06/baobabs-unbelievabl.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T14:17:47.627-05:00",
+          "updated_date": "2026-12-24T19:53:35.311-05:00"
+        },
+        {
+          "post_id": "623439823485129040",
+          "title": "What Is Shea Butter? Can You Eat It? (Food-Grade Guide)",
+          "url": "https://www.theafricangourmet.com/2023/05/food-grade-shea-butter-vs-cosmetic-shea.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:02:47.149-05:00",
+          "updated_date": "2026-12-24T19:53:35.312-05:00"
+        },
+        {
+          "post_id": "1288634941806897482",
+          "title": "Congolese Pondu and Fufu: Cassava Leaf Stew Recipe",
+          "url": "https://www.theafricangourmet.com/2022/06/congolese-pondu-and-fufu-cassava-nosh.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:03:16.896-05:00",
+          "updated_date": "2026-12-24T19:51:08.185-05:00"
+        },
+        {
+          "post_id": "5601323318999976701",
+          "title": "Somalia's Lost Banana Trade: How a Top Export Fell Apart",
+          "url": "https://www.theafricangourmet.com/2020/09/somalia-bananas-and-warlords.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:19:45.550-05:00",
+          "updated_date": "2026-12-24T19:53:40.726-05:00"
+        },
+        {
+          "post_id": "4162409851148590575",
+          "title": "Agege Bread Recipe: Lagos's Soft, Sweet Street Loaf",
+          "url": "https://www.theafricangourmet.com/2020/05/how-to-make-sweet-nigerian-agege-bread.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:03:29.569-05:00",
+          "updated_date": "2026-12-24T19:53:46.148-05:00"
+        },
+        {
+          "post_id": "4906008022529892541",
+          "title": "African Swahili Chicken Stew",
+          "url": "https://www.theafricangourmet.com/2020/02/african-swahili-chicken-stew.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T18:11:58.533-05:00",
+          "updated_date": "2026-12-24T19:53:46.491-05:00"
+        },
+        {
+          "post_id": "7196861064166529905",
+          "title": "Three Ethiopian Eggplant Stew Recipes",
+          "url": "https://www.theafricangourmet.com/2019/09/three-ethiopian-eggplant-stew-recipes.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T14:31:56.652-05:00",
+          "updated_date": "2026-12-24T19:53:48.293-05:00"
+        },
+        {
+          "post_id": "703164003284500964",
+          "title": "Amen and Ashe: What Blessing Words Mean at the Table",
+          "url": "https://www.theafricangourmet.com/2019/05/usage-of-amen-and-ashe-or-ase.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:25:55.681-05:00",
+          "updated_date": "2026-12-24T19:53:57.997-05:00"
+        },
+        {
+          "post_id": "829778727160801262",
+          "title": "West African Yams: How They're Grown, Plus a Sautéed Yam Recipe",
+          "url": "https://www.theafricangourmet.com/2019/04/perfect-vegan-sauteed-yams.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:27:57.797-05:00",
+          "updated_date": "2026-12-24T19:53:58.320-05:00"
+        },
+        {
+          "post_id": "7541757774153175912",
+          "title": "Ndebele Neck Rings and Sorghum: How Idzila Ties to the Harvest",
+          "url": "https://www.theafricangourmet.com/2019/04/wearing-neck-rings.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 795 -> 799",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:43:23.929-05:00",
+          "updated_date": "2026-12-24T19:54:00.496-05:00"
+        },
+        {
+          "post_id": "7882823635603685250",
+          "title": "Millet and Sorghum: The Difference Between Africa's Old Grains",
+          "url": "https://www.theafricangourmet.com/2019/04/learn-about-millet-plants.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:28:54.383-05:00",
+          "updated_date": "2026-12-24T19:54:03.136-05:00"
+        },
+        {
+          "post_id": "9195968091262735762",
+          "title": "Maggi Cubes: The Swiss Invention That Became African",
+          "url": "https://www.theafricangourmet.com/2019/03/maggi-cubes.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-18T09:16:44.487-05:00",
+          "updated_date": "2026-12-24T19:54:08.261-05:00"
+        },
+        {
+          "post_id": "4753628480103982084",
+          "title": "Kola Nut: Caffeine, West African Customs and Cola's Roots",
+          "url": "https://www.theafricangourmet.com/2019/01/kola-nut-customs-benefits-uses-and-side.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:41:38.114-05:00",
+          "updated_date": "2026-12-24T19:54:08.990-05:00"
+        },
+        {
+          "post_id": "3832682025953506916",
+          "title": "Ethiopian White Honey: What Happens When the Flowers Disappear?",
+          "url": "https://www.theafricangourmet.com/2019/01/ethiopian-white-honey-drought.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 828 -> 832",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T14:51:02.813-05:00",
+          "updated_date": "2026-12-24T19:54:11.115-05:00"
+        },
+        {
+          "post_id": "2060231023952837130",
+          "title": "Lablab Beans: Safe Preparation and Kenya's Njahi Stew",
+          "url": "https://www.theafricangourmet.com/2018/12/eating-and-cooking-lablab-beans.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:33:29.794-05:00",
+          "updated_date": "2026-12-24T19:54:15.422-05:00"
+        },
+        {
+          "post_id": "5072649332408244503",
+          "title": "African Pink Rice Island",
+          "url": "https://www.theafricangourmet.com/2018/11/african-pink-rice-island.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T14:57:57.279-05:00",
+          "updated_date": "2026-12-24T19:54:19.153-05:00"
+        },
+        {
+          "post_id": "2595390660911206730",
+          "title": "African River Turtle Soup, and the Florida Stew I Grew Up Eating",
+          "url": "https://www.theafricangourmet.com/2018/09/turtle-soup-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:34:02.492-05:00",
+          "updated_date": "2026-12-24T19:54:19.747-05:00"
+        },
+        {
+          "post_id": "4881381257372069964",
+          "title": "Amaranth Greens: How African Cooks Prepare This 'Weed'",
+          "url": "https://www.theafricangourmet.com/2018/04/amaranth-plant.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-07T01:34:53.347-05:00",
+          "updated_date": "2026-12-24T19:54:23.055-05:00"
+        },
+        {
+          "post_id": "1215718187836634507",
+          "title": "Easy Cabbage Recipe from Lesotho: Moroho with Papa",
+          "url": "https://www.theafricangourmet.com/2018/04/easy-cabbage-recipe.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 805 -> 798",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T15:07:40.095-05:00",
+          "updated_date": "2026-12-24T19:54:26.291-05:00"
+        },
+        {
+          "post_id": "5061829177502634674",
+          "title": "Ugali vs Fufu: The Real Difference, Plus Both Recipes",
+          "url": "https://www.theafricangourmet.com/2018/03/ugali-oo-gahl-ee-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:03:42.454-05:00",
+          "updated_date": "2026-12-24T19:54:30.345-05:00"
+        },
+        {
+          "post_id": "9054214281550938531",
+          "title": "Algerian Lamb Recipe: Lham Lahlou, the Sweet Lamb of Ramadan",
+          "url": "https://www.theafricangourmet.com/2018/03/lamb-recipe.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 789 -> 773",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T15:12:42.797-05:00",
+          "updated_date": "2026-12-24T19:54:30.768-05:00"
+        },
+        {
+          "post_id": "515252855445024992",
+          "title": "Cooking with Shea Butter: Coconut Curry Mixed Nuts Recipe",
+          "url": "https://www.theafricangourmet.com/2018/02/better-cooking-with-shea-butter.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:03:55.148-05:00",
+          "updated_date": "2026-12-24T19:54:33.798-05:00"
+        },
+        {
+          "post_id": "9133656066392799705",
+          "title": "Kaldou Sea Bream Fish Soup",
+          "url": "https://www.theafricangourmet.com/2018/02/kaldou-sea-bream-fish-soup.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:48:16.417-05:00",
+          "updated_date": "2026-12-24T19:54:37.638-05:00"
+        },
+        {
+          "post_id": "5287652045395455454",
+          "title": "Ten African Food Proverbs and the Wisdom They Carry",
+          "url": "https://www.theafricangourmet.com/2018/02/best-ten-african-food-sayings-proverbs-quotes.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:38:30.166-05:00",
+          "updated_date": "2026-12-24T19:54:46.335-05:00"
+        },
+        {
+          "post_id": "3438201444411789076",
+          "title": "Senegalese Chicken Vermicelli Recipe",
+          "url": "https://www.theafricangourmet.com/2018/01/senegalese-chicken-vermicelli-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:04:20.354-05:00",
+          "updated_date": "2026-12-24T19:54:44.367-05:00"
+        },
+        {
+          "post_id": "2950128727174167185",
+          "title": "Chikanda: Zambia's Orchid 'African Polony' Under Threat",
+          "url": "https://www.theafricangourmet.com/2018/01/rare-wild-vegetables-african-orchids.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-08T12:54:23.236-05:00",
+          "updated_date": "2026-12-24T19:54:50.441-05:00"
+        },
+        {
+          "post_id": "28553779446699036",
+          "title": "Egyptian Pigeon: What It Tastes Like and How to Cook It",
+          "url": "https://www.theafricangourmet.com/2018/01/what-does-pigeon-taste-like.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:04:32.069-05:00",
+          "updated_date": "2026-12-24T19:54:50.440-05:00"
+        },
+        {
+          "post_id": "7770095607298401748",
+          "title": "South African Apricot Beef Curry Recipe (Slow Cooker)",
+          "url": "https://www.theafricangourmet.com/2018/01/south-african-beef-curry-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:04:43.713-05:00",
+          "updated_date": "2026-12-24T19:54:57.376-05:00"
+        },
+        {
+          "post_id": "8758739265768534030",
+          "title": "Learn Southern Africa Braai Vocabulary",
+          "url": "https://www.theafricangourmet.com/2017/12/learn-southern-africa-braai-vocabulary.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:48:26.689-05:00",
+          "updated_date": "2026-12-24T19:54:59.413-05:00"
+        },
+        {
+          "post_id": "6610634888732399339",
+          "title": "Growing Apples in Africa: How Apples Thrive from the Cape to the Equator",
+          "url": "https://www.theafricangourmet.com/2017/11/growing-apples-in-africa.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T18:40:25.971-05:00",
+          "updated_date": "2026-12-24T19:55:03.376-05:00"
+        },
+        {
+          "post_id": "8153630009071228172",
+          "title": "How Snakebites Threaten African Farmers and Their Harvests",
+          "url": "https://www.theafricangourmet.com/2017/10/Dangerous-Venomous-Snakebites-Are-Common-In-Africa-Life-Saving-Treatment-Is-Not.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-11T19:00:49.408-05:00",
+          "updated_date": "2026-12-24T19:55:04.367-05:00"
+        },
+        {
+          "post_id": "600697211353755674",
+          "title": "Ota Benga's Food Story: From the Congo Forest to New York",
+          "url": "https://www.theafricangourmet.com/2017/10/life-and-death-of-african-man-ota-benga.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-17T14:07:44.633-05:00",
+          "updated_date": "2026-12-24T19:57:34.191-05:00"
+        },
+        {
+          "post_id": "4728999524398357152",
+          "title": "Giant African Land Snail: Facts, Dangers, and Global Spread",
+          "url": "https://www.theafricangourmet.com/2017/09/giant-african-snails-are-about-size-of-an-average-sized-adult-fist.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T08:09:00.359-05:00",
+          "updated_date": "2026-12-24T19:57:33.819-05:00"
+        },
+        {
+          "post_id": "816889372840657415",
+          "title": "Traditional African Herbal Medicine and HIV: What the Science Says",
+          "url": "https://www.theafricangourmet.com/2017/09/best-traditional-african-herbal.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T18:46:17.293-05:00",
+          "updated_date": "2026-12-24T19:57:33.895-05:00"
+        },
+        {
+          "post_id": "2564614214601413008",
+          "title": "Fried Obuunu Plantains – Recipe & Botany of a West African Staple",
+          "url": "https://www.theafricangourmet.com/2017/07/fried-obuunu-plantains-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-11T19:26:37.544-05:00",
+          "updated_date": "2026-12-24T19:57:36.789-05:00"
+        },
+        {
+          "post_id": "7166227051549058661",
+          "title": "Preserved Lemons (Msir): How North Africa Makes Them with Salt",
+          "url": "https://www.theafricangourmet.com/2017/07/pickled-lemon-seasoning.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-11T19:26:52.585-05:00",
+          "updated_date": "2026-12-24T19:57:46.382-05:00"
+        },
+        {
+          "post_id": "1115156692554661966",
+          "title": "Egyptian Liver (Kibda) Recipe, Seared in Shea Butter",
+          "url": "https://www.theafricangourmet.com/2017/07/liver-lovers-recipe.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:30:11.090-05:00",
+          "updated_date": "2026-12-24T19:57:45.512-05:00"
+        },
+        {
+          "post_id": "8079326095547079253",
+          "title": "Zulu Beer Making: Utshwala and the Sorghum Beers of Southern Africa",
+          "url": "https://www.theafricangourmet.com/2017/07/zulu-african-beer-making.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:48:47.089-05:00",
+          "updated_date": "2026-12-24T19:57:56.731-05:00"
+        },
+        {
+          "post_id": "6705415270099940333",
+          "title": "What Is Palm Wine? Following It From the Tree to the Cup",
+          "url": "https://www.theafricangourmet.com/2017/07/what-is-palm-wine.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T19:07:25.801-05:00",
+          "updated_date": "2026-12-24T19:57:47.201-05:00"
+        },
+        {
+          "post_id": "3823998499237645059",
+          "title": "Senegalese Sombi Sweet Milk Pudding",
+          "url": "https://www.theafricangourmet.com/2017/07/senegalese-sombi-sweet-milk-pudding.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:01:18.515-05:00",
+          "updated_date": "2026-12-24T19:57:45.512-05:00"
+        },
+        {
+          "post_id": "2793471362104406151",
+          "title": "How to Clean and Cook Chicken Feet, Step by Step",
+          "url": "https://www.theafricangourmet.com/2017/02/how-to-prepare-chicken-feet.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:31:56.550-05:00",
+          "updated_date": "2026-12-24T19:57:56.963-05:00"
+        },
+        {
+          "post_id": "5012480640839962295",
+          "title": "Sarah Baartman: The Food Story the Records Left Out",
+          "url": "https://www.theafricangourmet.com/2016/12/sarah-baartman-food-story.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-14T04:56:29.919-05:00",
+          "updated_date": "2026-12-24T19:57:57.473-05:00"
+        },
+        {
+          "post_id": "1947413642454887131",
+          "title": "Top 20 Largest Countries in Africa, Ranked by Size",
+          "url": "https://www.theafricangourmet.com/2016/11/top-20-largest-countries-in-africa.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T08:04:35.310-05:00",
+          "updated_date": "2026-12-24T19:57:57.790-05:00"
+        },
+        {
+          "post_id": "1330275855859164502",
+          "title": "The First Banana Tree: An African Folktale and What It Teaches",
+          "url": "https://www.theafricangourmet.com/2016/11/african-folktale-story-of-first-banana.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T08:04:45.521-05:00",
+          "updated_date": "2026-12-24T19:58:09.012-05:00"
+        },
+        {
+          "post_id": "9171065769878266588",
+          "title": "Pumpkin in Africa: From Zulu Sweet and Creamy Mashed Pumpkin to Eritrean Pumpkin Stew",
+          "url": "https://www.theafricangourmet.com/2016/11/zulu-sweet-and-creamy-mashed-pumpkin.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 1193 -> 1197",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:49:25.823-05:00",
+          "updated_date": "2026-12-24T19:58:07.849-05:00"
+        },
+        {
+          "post_id": "4548741355183266998",
+          "title": "Sudanese Moukhbaza: Sweet and Spicy Banana Chili Paste Recipe",
+          "url": "https://www.theafricangourmet.com/2016/11/recipe-sudanese-moukhbaza-something.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:29:06.072-05:00",
+          "updated_date": "2026-12-24T19:58:10.480-05:00"
+        },
+        {
+          "post_id": "1752051937810345469",
+          "title": "The Weight of Firewood: African Women and the Cooking Fire",
+          "url": "https://www.theafricangourmet.com/2016/10/burdens-of-women-collecting-firewood-in.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:28:40.559-05:00",
+          "updated_date": "2026-12-24T19:58:10.889-05:00"
+        },
+        {
+          "post_id": "5469319077862234462",
+          "title": "Kisra: Sudan's Fermented Sorghum Flatbread and How to Make It",
+          "url": "https://www.theafricangourmet.com/2016/09/easy-sudanese-kisra-bread.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:05:55.257-05:00",
+          "updated_date": "2026-12-24T19:58:20.077-05:00"
+        },
+        {
+          "post_id": "2882887084190935967",
+          "title": "Sudanese Aseeda (Asida) Recipe: A Honey and Butter Dessert",
+          "url": "https://www.theafricangourmet.com/2016/09/sudanese-aseeda-honey-dessert-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:28:13.187-05:00",
+          "updated_date": "2026-12-24T19:58:21.328-05:00"
+        },
+        {
+          "post_id": "5529218595402530933",
+          "title": "Bambara Groundnuts and Peanuts Are Not the Same",
+          "url": "https://www.theafricangourmet.com/2016/09/bambara-groundnuts-and-peanuts-are-not.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:19:21.589-05:00",
+          "updated_date": "2026-12-24T19:58:22.857-05:00"
+        },
+        {
+          "post_id": "6813353804179967628",
+          "title": "Attiéké Poisson: Côte d'Ivoire's Fish and Fermented Cassava Plate",
+          "url": "https://www.theafricangourmet.com/2016/08/fried-fish-attieke-poisson-grille.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:49:36.085-05:00",
+          "updated_date": "2026-12-24T19:58:31.092-05:00"
+        },
+        {
+          "post_id": "1031679061755132038",
+          "title": "African Teeth Whitening Toothbrush Trees: Natural Miswak, Neem, and Siwak Twigs",
+          "url": "https://www.theafricangourmet.com/2016/08/african-teeth-whitening-toothbrush-trees-natural-miswak-neem-siwak-twigs.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T19:25:24.788-05:00",
+          "updated_date": "2026-12-24T19:58:21.686-05:00"
+        },
+        {
+          "post_id": "3206587410606694646",
+          "title": "Dagara Cosmology – Tingan, Tenbalu & The Elemental Wheel",
+          "url": "https://www.theafricangourmet.com/2016/07/whats-your-dagara-cosmology-sign.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:20:19.403-05:00",
+          "updated_date": "2026-12-24T19:58:33.736-05:00"
+        },
+        {
+          "post_id": "5574246559857033825",
+          "title": "The Rice Shock: When a 1979 Price Rise Turned Deadly in Liberia",
+          "url": "https://www.theafricangourmet.com/2016/07/liberian-rice-riot-of-1979.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-06T21:35:22.665-05:00",
+          "updated_date": "2026-12-24T19:58:33.997-05:00"
+        },
+        {
+          "post_id": "4031466730981241218",
+          "title": "Survival of the Fattest: The Sculpture About Hunger and Plenty",
+          "url": "https://www.theafricangourmet.com/2016/05/survival-of-fattest.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T08:22:30.536-05:00",
+          "updated_date": "2026-12-24T19:58:33.370-05:00"
+        },
+        {
+          "post_id": "3888903471607375816",
+          "title": "Cow Foot Stew: Africa's Soul Food, From Nigerian Nkwobi to South African Amanqina",
+          "url": "https://www.theafricangourmet.com/2015/12/africa-sole-food-cow-foot-stew-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:49:46.354-05:00",
+          "updated_date": "2026-12-24T19:58:42.574-05:00"
+        },
+        {
+          "post_id": "2838517634303670953",
+          "title": "Goliath Frog: The World's Largest Frog, Up to 7 Pounds",
+          "url": "https://www.theafricangourmet.com/2015/09/africa-goliath-frogs-big-as-newborn-baby.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T08:06:20.161-05:00",
+          "updated_date": "2026-12-24T19:58:44.243-05:00"
+        },
+        {
+          "post_id": "2727862064767890399",
+          "title": "Imbuya Spinach Vegetable Soup",
+          "url": "https://www.theafricangourmet.com/2015/09/imbuya-spinach-vegetable-soup.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 1688 -> 1634",
+            "labels_changed",
+            "reference_count 26 -> 20"
+          ],
+          "previous_updated_date": "2026-12-22T04:01:38.940-05:00",
+          "updated_date": "2026-12-24T19:58:45.034-05:00"
+        },
+        {
+          "post_id": "8897025982813557947",
+          "title": "African Slow Cooker Recipes: A Guide, Plus South African Chutney Chicken",
+          "url": "https://www.theafricangourmet.com/2015/08/african-slow-cooker-recipes.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:50:45.455-05:00",
+          "updated_date": "2026-12-24T19:58:56.300-05:00"
+        },
+        {
+          "post_id": "4798286256935729862",
+          "title": "How to Make Banana Beer: Rwanda's Urwagwa and East Africa's Banana Brews",
+          "url": "https://www.theafricangourmet.com/2015/08/how-to-make-banana-beer.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:50:35.252-05:00",
+          "updated_date": "2026-12-24T19:58:55.225-05:00"
+        },
+        {
+          "post_id": "3035630578338646436",
+          "title": "Afternoon Tea Honey Cake Rooibos Honey Tea Loaf",
+          "url": "https://www.theafricangourmet.com/2015/08/afternoon-tea-honey-cake.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:08:22.159-05:00",
+          "updated_date": "2026-12-24T19:58:53.819-05:00"
+        },
+        {
+          "post_id": "7745970747096611683",
+          "title": "Mampoer: South Africa's Fiery Fruit Brandy and the Story Behind Its Name",
+          "url": "https://www.theafricangourmet.com/2015/07/mampoer-south-african-home-distilled.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T21:16:53.287-05:00",
+          "updated_date": "2026-12-24T19:58:56.311-05:00"
+        },
+        {
+          "post_id": "4994506551192931212",
+          "title": "Okra Plant Field Notes: Pods, Flowers and Seeds on One Plant",
+          "url": "https://www.theafricangourmet.com/2015/04/okra-plant-field-notes.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T04:06:18.637-05:00",
+          "updated_date": "2026-12-24T19:59:06.338-05:00"
+        },
+        {
+          "post_id": "3597373760586183150",
+          "title": "Prison Food at Luzira, Uganda: Posho, Beans and Little Else",
+          "url": "https://www.theafricangourmet.com/2015/04/uganda-luzira-maximum-security-prison.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:32:31.275-05:00",
+          "updated_date": "2026-12-24T19:59:07.447-05:00"
+        },
+        {
+          "post_id": "3642910207357106741",
+          "title": "Botswana Madombi: Traditional Dumplings Steamed on the Stew",
+          "url": "https://www.theafricangourmet.com/2015/04/botswana-madombi-traditional-dumplings.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 750 -> 762",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:50:55.828-05:00",
+          "updated_date": "2026-12-24T19:59:07.446-05:00"
+        },
+        {
+          "post_id": "5367247004707873835",
+          "title": "Baobab Drinks Across Africa: Bouye, Gongoleez, Mabuyu and an Easy Baobab Juice",
+          "url": "https://www.theafricangourmet.com/2015/03/mabuyu-baobab-juice.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 998 -> 1002",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:51:06.153-05:00",
+          "updated_date": "2026-12-24T19:59:07.446-05:00"
+        },
+        {
+          "post_id": "5289885059120417974",
+          "title": "Inyama Yenkukhu: South African Smothered Chicken with Yellow Rice",
+          "url": "https://www.theafricangourmet.com/2014/11/south-african-smothered-chicken-inyama.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:51:43.854-05:00",
+          "updated_date": "2026-12-24T19:59:17.481-05:00"
+        },
+        {
+          "post_id": "7092972822252535948",
+          "title": "Homemade Groundnut Powder: West Africa's Peanut Pantry Staple",
+          "url": "https://www.theafricangourmet.com/2014/10/homemade-groundnut-powder.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:51:54.108-05:00",
+          "updated_date": "2026-12-24T19:59:18.989-05:00"
+        },
+        {
+          "post_id": "4296027864108140165",
+          "title": "She Feeds Africa – The Unseen Majority Who Feed a Continent",
+          "url": "https://www.theafricangourmet.com/2014/06/almost-half-of-agricultural-workers-in.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:27:05.859-05:00",
+          "updated_date": "2026-12-24T19:59:20.990-05:00"
+        },
+        {
+          "post_id": "8766411122543002917",
+          "title": "Kei Apple Tomato Chutney: A South African Fruit Recipe",
+          "url": "https://www.theafricangourmet.com/2014/03/apple-tomato-chutney.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:26:38.581-05:00",
+          "updated_date": "2026-12-24T19:59:19.089-05:00"
+        },
+        {
+          "post_id": "4203122946244290106",
+          "title": "Umsila Wenkomo: South African Oxtail Stew, Nelson Mandela's Favorite",
+          "url": "https://www.theafricangourmet.com/2014/02/umsila-wenkomo-aka-oxtail-stew-slow.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:52:04.288-05:00",
+          "updated_date": "2026-12-24T19:59:28.267-05:00"
+        },
+        {
+          "post_id": "5499213476141552413",
+          "title": "The First Machine: The Mortar and Pestle in a Mali Kitchen",
+          "url": "https://www.theafricangourmet.com/2013/10/cooking-in-mali.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 1196 -> 1311",
+            "labels_changed",
+            "reference_count 10 -> 8"
+          ],
+          "previous_updated_date": "2026-11-27T13:57:30.276-05:00",
+          "updated_date": "2026-12-24T19:59:31.820-05:00"
+        },
+        {
+          "post_id": "5984128351628000889",
+          "title": "The Cowpea That Feeds West Africa, From Nigeria and Niger to Mauritania",
+          "url": "https://www.theafricangourmet.com/2012/08/niebe-is-variety-of-cowpea-grown-by.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 962 -> 966",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:52:14.561-05:00",
+          "updated_date": "2026-12-24T19:59:29.777-05:00"
+        },
+        {
+          "post_id": "2246340968757771660",
+          "title": "Marula Fruit: Buganu Wine, Elephants and a Royal Festival",
+          "url": "https://www.theafricangourmet.com/2012/03/marula-fruit-that-drives-elephants-mad.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:26:13.314-05:00",
+          "updated_date": "2026-12-24T19:59:31.912-05:00"
+        },
+        {
+          "post_id": "4526596630263532897",
+          "title": "Liberian Rice Bread: An Easy Gluten-Free Plantain Loaf",
+          "url": "https://www.theafricangourmet.com/2012/02/liberian-rice-bread-is-traditional.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:24:46.803-05:00",
+          "updated_date": "2026-12-24T19:59:39.594-05:00"
+        },
+        {
+          "post_id": "4216714635106484386",
+          "title": "Zambian Impwa and Mushroom Soup: Garden Eggs and the Gifts of the Rainy Season",
+          "url": "https://www.theafricangourmet.com/2011/02/zambian-impwa-eggplant-mushroom-soup.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 856 -> 860",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:52:43.401-05:00",
+          "updated_date": "2026-12-24T19:59:41.000-05:00"
+        },
+        {
+          "post_id": "9030907919398266739",
+          "title": "Savory Garlic Mashed Breadfruit, the São Tomé Way",
+          "url": "https://www.theafricangourmet.com/2010/07/savory-garlic-mashed-breadfruit-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-21T07:52:53.685-05:00",
+          "updated_date": "2026-12-24T19:59:42.986-05:00"
+        },
+        {
+          "post_id": "3926660222137531595",
+          "title": "Egyptian Karkaday Hibiscus Tea",
+          "url": "https://www.theafricangourmet.com/2010/02/egyptian-karkaday-hibiscus-tea.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-20T14:09:43.281-05:00",
+          "updated_date": "2026-12-24T19:59:43.412-05:00"
+        },
+        {
+          "post_id": "7597034367442472698",
+          "title": "Nigerian Groundnut Stew with Red Palm Oil: Recipe and Story",
+          "url": "https://www.theafricangourmet.com/2009/05/nigerian-stew.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:24:19.744-05:00",
+          "updated_date": "2026-12-24T19:59:52.078-05:00"
+        },
+        {
+          "post_id": "1582795169711916280",
+          "title": "From Waste to Taste: The Papaya Seed’s Journey to a Peppery Tea",
+          "url": "https://www.theafricangourmet.com/2009/04/papaya-seed-tea.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:23:52.095-05:00",
+          "updated_date": "2026-12-24T19:59:53.386-05:00"
+        },
+        {
+          "post_id": "3882435399679611582",
+          "title": "How to Eat Fufu: Complete Guide to West African Staple Food",
+          "url": "https://www.theafricangourmet.com/2009/04/how-to-eat-fufu.html",
+          "changes": [
+            "content_html_changed",
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:19:50.125-05:00",
+          "updated_date": "2026-12-24T19:59:53.800-05:00"
+        },
+        {
+          "post_id": "975216321568645931",
+          "title": "Africa's Food Timeline: Old Staples and Newer Crops Like Maize",
+          "url": "https://www.theafricangourmet.com/2009/03/african-american-kitchens-are-not-so.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:22:22.801-05:00",
+          "updated_date": "2026-12-24T19:59:55.802-05:00"
+        },
+        {
+          "post_id": "7193401187925336658",
+          "title": "Bamia na Nazi: Tanzanian Curried Coconut Okra Recipe",
+          "url": "https://www.theafricangourmet.com/2009/03/curried-tanzanian-coconut-okra-recipe.html",
+          "changes": [
+            "labels_changed"
+          ],
+          "previous_updated_date": "2026-12-22T05:21:55.245-05:00",
+          "updated_date": "2026-12-24T20:00:04.426-05:00"
+        },
+        {
+          "post_id": "2537224197240982511",
+          "title": "African Countries: 54 Nations, Five Regions, and the Spice Jar That Tells Them Apart",
+          "url": "https://www.theafricangourmet.com/2009/03/african-regions-and-countries.html",
+          "changes": [
+            "content_html_changed",
+            "word_count 994 -> 961"
+          ],
+          "previous_updated_date": "2026-12-22T04:51:05.948-05:00",
+          "updated_date": "2026-12-24T19:29:14.448-05:00"
+        }
+      ],
       "metadata_only_updates": [],
       "removed_posts": [],
       "counts": {
-        "new": 0,
-        "updated": 0,
+        "new": 7,
+        "updated": 123,
         "metadata_only_updates": 0,
         "removed": 0
       }
     }
   },
   "posts": [
+    {
+      "post_id": "4357167068038595034",
+      "title": "The Foodways We Didn't Think to Document: What Children in Orphanages Actually Eat",
+      "published_date": "2026-12-27T09:00:00.000-05:00",
+      "updated_date": "2026-12-27T09:00:00.193-05:00",
+      "url": "https://www.theafricangourmet.com/2026/12/the-foodways-we-didnt-think-to-document.html",
+      "author": "Ivy Newton",
+      "labels": [
+        "African food history",
+        "Children",
+        "foodways",
+        "Ghana",
+        "Nigeria",
+        "Orphan",
+        "South Africa",
+        "Tanzania",
+        "Uganda"
+      ],
+      "full_html_content": "<style>\n.ag-fw-box{padding:.85em 1.1em;border:1px solid #d8cbb8;border-left:4px solid #8b5e3c;background:#faf7f2;margin:1.4em 0;font-size:.96em}\n.ag-fw-box p{margin:.4em 0}\n.ag-fw-refs li{margin:.45em 0}\n.ag-fw-refs a{overflow-wrap:anywhere;word-break:break-word}\n</style>\n<h1 style=\"text-align: left;\">The Foodways We Didn't Think to Document: What Children in Orphanages Actually Eat</h1><p><em>By Ivy Newton</em></p>\n<figure style=\"margin: 1.5em 0px;\">\n  <img alt=\"Hand pressing a wooden paddle through thick white ugali in a steel pot while another hand steadies the pot with a towel.\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj85rKlGnxGx_wk4yU3d0gEFirZNbRI7HwgiozEPOv5oHnAwqQe6iZzC8TCGPlo1GtyThpM0qnQhriWlgjNPJu4vmjZczuchbjtcrzxsf04EmZw3arxKsk3BR0sEyBjzl6w6lqAfDUlHg3qP89TYxH7vcelhGWCEkMXM1i44yVCZRqclK-wymZCqHt4Yr-E/s1600/ugali-stirring-wooden-paddle-steel-pot.jpg\" style=\"display: block; height: auto; margin: 0px auto; max-width: 100%;\" title=\"Stirring ugali with a wooden paddle\" />\n  <figcaption style=\"font-style: italic; margin-top: 0.5em; text-align: center;\">\n    Ugali being turned on the stove. The dough is stiff enough that the pot has to be held still.\n  </figcaption>\n</figure>\n\n<div style=\"border-left: 4px solid rgb(181, 101, 29); margin: 1em 0px; padding: 0.5em 1em;\">\n  <p><strong>Picture record</strong></p>\n  <p><strong>What is seen:</strong> A coarse, off-white dough in a deep steel pot on a stove. One hand grips a wooden paddle low, near the food. Another holds the pot with a towel.</p>\n  <p><strong>What it shows:</strong> Ugali partway through cooking, still rough and not yet a smooth mound.</p>\n</div>\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": {\n    \"@vocab\": \"https://schema.org/\",\n    \"ea\": \"https://chicafricanculture.github.io/foodway-record/ns#\"\n  },\n  \"@type\": \"ImageObject\",\n  \"name\": \"Stirring ugali with a wooden paddle\",\n  \"contentUrl\": \"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj85rKlGnxGx_wk4yU3d0gEFirZNbRI7HwgiozEPOv5oHnAwqQe6iZzC8TCGPlo1GtyThpM0qnQhriWlgjNPJu4vmjZczuchbjtcrzxsf04EmZw3arxKsk3BR0sEyBjzl6w6lqAfDUlHg3qP89TYxH7vcelhGWCEkMXM1i44yVCZRqclK-wymZCqHt4Yr-E/s1600/ugali-stirring-wooden-paddle-steel-pot.jpg\",\n  \"caption\": \"Ugali being turned on the stove. The dough is stiff enough that the pot has to be held still.\",\n  \"description\": \"A coarse, off-white ugali dough in a deep steel pot on a stove. One hand grips a wooden paddle low, near the food. Another holds the pot with a towel.\",\n  \"about\": { \"@type\": \"Thing\", \"name\": \"Ugali\" },\n  \"ea:absences\": {\n    \"creator\": { \"ea:absenceKind\": \"not_recorded\", \"ea:reason\": \"photographer not yet noted\" },\n    \"dateCreated\": { \"ea:absenceKind\": \"not_recorded\", \"ea:reason\": \"date not yet noted\" },\n    \"contentLocation\": { \"ea:absenceKind\": \"not_recorded\", \"ea:reason\": \"place not yet noted\" }\n  }\n}\n</script>\n<section class=\"ag-fw-faq\">\n<h2>Frequently Asked Questions</h2>\n<h3>What do children in African orphanages actually eat?</h3>\n<p>Meals vary widely by region and home. Studies document cassava flour, fish, and beans in Kogi State, Nigeria; <em>posho</em> (maize meal) and beans in children’s homes in Kampala, Uganda; and traditional Zulu dishes such as <em>puthu</em> (crumbly maize porridge), samp and beans, rice, curried beans, and bread with peanut butter in KwaZulu-Natal, South Africa.</p>\n<h3>Do children in African orphanages always have worse nutrition than children living with families?</h3>\n<p>No. The research shows a mixed picture. A Lagos study found lower wasting among children under five in orphanages (5.6%) than in neighboring families (14.4%), and a Ghana study found more varied diets among orphans under five. At the same time, a 2026 study in Kogi State, Nigeria found iron and calcium shortfalls across ages and lower energy intake among four- and five-year-olds.</p>\n<h3>Why are orphanage meals considered an African foodway?</h3>\n<p>Institutional meals carry cooking technique, cultural choices, and memory—not just calories. Some homes deliberately serve traditional dishes so children stay connected to family meals, resident girls in Kampala offered a cook’s criticism of how beans were fried, and in Tanzania’s Southern Highlands, children heading orphan households gathered and sold wild orchid tubers to buy food.</p>\n<h3>What is still missing from research on orphanage food?</h3>\n<p>Most studies measure intake without recording who taught the cooks, how kitchens handle firewood, water, and smoke, or whether institutional menus match what children ate at home before separation. Open-access documentation formats like Foodway Record are designed to capture both what is known and what was never asked.</p>\n</section>\n<p>When we picture an orphanage, we picture absence. The missing parents, the institutional corridor, the bunk bed, the loss. And the food, if we picture it at all, is sterile by association: something reconstituted, something handed out, something that belongs to no one.</p>\n<p>Much of the research I found asks one question about that food: are the children getting enough? It is a necessary question. A few studies go further and ask children what they think of their meals. What I could rarely find was the rest of the story: who taught the cook, how the dish was made, and whether it resembles what the child ate at home.</p>\n<p>This post pulls together some of what is scattered. It argues that orphanage foodways deserve to be documented, not despite the loss, but including it.</p>\n<h2>The nutrition studies tell a real but mixed story</h2>\n<p>Start with Kogi State, Nigeria, where <a href=\"https://doi.org/10.1017/jns.2026.10091\">a 2026 study</a> surveyed 120 children aged two to five in 15 orphanages. Researchers weighed the food of 23 of them over three days.</p>\n<p>In that small group, four-year-olds got about 74% of the recommended energy and five-year-olds about 64%. Two- and three-year-olds got more than the recommended amount. Iron fell short at every age, and calcium reached less than half the recommendation.</p>\n<p>The authors point to heavy reliance on cassava flour, too little protein food, and few fruits and vegetables. Yet caregivers in the same study reported fish every day for 78% of the children and beans for 62%. The plate is harder to read than the summary suggests.</p>\n<p>Nor do orphanage children always fare worse than their neighbors. <a href=\"https://doi.org/10.4314/jcmphc.v33i1.7\">In Lagos</a>, researchers compared 180 children under five in orphanages with 180 living with families nearby. Wasting affected 5.6% of the orphanage children and 14.4% of the others. <a href=\"https://doi.org/10.1186/s40795-018-0240-0\">In Ghana</a>, orphans under five had more varied diets than children who were not orphans.</p>\n<p>These findings matter. But notice what the method is not built to see. Cassava flour is not only a source of starch. It is a food with a technique, a history, and a regional grammar. A nutrition table can record its inadequacy without recording its meaning.</p>\n<h2>A menu with a reason</h2>\n<p>A different kind of record comes from KwaZulu-Natal, South Africa. In November 2006, an American undergraduate, Madelaine Colby-Newton, <a href=\"https://digitalcollections.sit.edu/isp_collection/256\">visited children’s homes there</a> and asked their staff how the children were being raised.</p>\n<p>At God’s Golden Acre, a volunteer named Caroline Horn told her the children ate five times a day: breakfast, lunch, dinner, and two snacks. Horn described the food as traditional Zulu. She listed rice, <em>puthu</em> (a crumbly maize porridge), porridge, samp and beans, and curried beans, with chicken three times a week and beef curry now and then. Bread and peanut butter was a common snack.</p>\n<p>The detail that should stop you is the reason. Some of the children went back to their families on weekends and holidays. As Horn explained it, the home’s leaders wanted the children’s eating to stay consistent, so that they would not grow used to unfamiliar food.</p>\n<p>Horn herself had doubts about the diet. She called it “very high in carbohydrates; not too good for them.” So the same menu could be a nutritional worry and a cultural choice at once.</p>\n<p>At a second home, Kenosis, the director said that Zulu foster mothers chose what to serve, and that it was usually traditional Zulu food.</p>\n<p>This is thin evidence, and it should be read that way. It is a student paper built on short conversations with staff. The author warns readers about her own bias, and Horn had been in the country about two months. No child or cook is heard from. It shows a home giving a reason for its menu that was not about nutrition. It does not show that a food tradition was successfully passed on.</p>\n<p>A <a href=\"https://researchspace.ukzn.ac.za/server/api/core/bitstreams/55d3e12a-df8d-480b-b39e-e512952a07e2/content\">2010 master’s thesis</a> by Ashling McCarthy adds another glimpse from the same province. At a foster home called Siyaphambili, the foster mother generally did the cooking. Foster parents took the children grocery shopping and let them help choose the week’s food. The children were overwhelmed at first by having a say. One foster father contrasted this with institutions, where meals were planned without asking them.</p>\n<h2>What the children say</h2>\n<p>Children’s voices are not missing from the research, but they are easy to overlook. In 2013, researchers held group discussions with 43 girls aged 12 to 17 in <a href=\"https://doi.org/10.1186/s12914-016-0086-y\">five children’s homes in Kampala, Uganda</a>.</p>\n<p>The most common dish was <em>posho</em> (maize meal) and beans. In two homes, girls said they were tired of it. In one of those, the younger girls reported eating only once a day. In the other, girls said that asking for more could get them chased away or beaten.</p>\n<p>The homes were not all alike. Girls at one said they were content with how the food tasted. At another, most liked it, though some complained that the beans were not fried properly. That is a cook’s criticism. It is also exactly the kind of knowledge a nutrition table has no place for.</p>\n<p>Research on <a href=\"https://doi.org/10.1080/14733285.2010.494863\">food practices in residential care</a> makes a related point. Staff worked hard to make a children’s home feel like a family home, but children could still find those routines constraining. A meal can be meant as comfort and received as a rule.</p>\n<h2>Children who bring in the food</h2>\n<p>A third strand, from Tanzania, stretches the category further. In 2006 and 2007, researchers <a href=\"https://doi.org/10.2989/16085906.2011.626287\">surveyed 152 households</a> in three villages in the Southern Highlands. Children orphaned by AIDS headed 57 of them.</p>\n<p>Those children gathered and sold the edible tubers of wild orchids. Almost all of their households depended on that cash to buy food throughout the year. They spent more time gathering than children in the other households did, and they owned less.</p>\n<p>This is not orphanage food. But it is an orphan foodway, and it corrects a picture of children only as people who are fed. Here they are gatherers, sellers, and providers.</p>\n<p>It should not be romanticized. The researchers concluded that the work helped these children survive but did not lift them out of poverty.</p>\n<h2>What I could not find</h2>\n<p>My search was not exhaustive, and there may be work I missed. But in the sources gathered here, three things are absent or nearly so.</p>\n<p><strong>Who taught the dish.</strong> A few sources say who chose or cooked the food. None that I read says who taught that person, or whether the children were learning to make it themselves.</p>\n<p><strong>How the food was cooked.</strong> I found no study of an orphanage kitchen that records the fuel, the water, the hours, and the smoke together. The clues come sideways. At one Kampala home, girls said that a shortage of firewood for boiling water was the main obstacle to clean drinking water.</p>\n<p>These questions are being asked about schools. In <a href=\"https://doi.org/10.1088/2752-5309/ad4202\">three Nairobi schools</a>, researchers found that pollution in the kitchens tripled during cooking, and catering staff reported wheezing. An orphanage kitchen deserves the same attention.</p>\n<p><strong>How it compares with home.</strong> The KwaZulu-Natal account says a home wanted its food to match what children ate with their families. Nobody in that account checked whether it did. We do not know whether the dish survived the move or was replaced.</p>\n<h2>Why this matters, and how to document it</h2>\n<p>The reason to document orphanage foodways is not sentimental. Food can be one of the threads between a child’s life before and after separation, and an institution’s choices may keep that thread or break it. We cannot tell which is happening, or where, or why, from records of intake alone.</p>\n<p>This is where a documentation schema earns its keep. An archive built for lineage asks who taught whom, and whether the knowledge was taught, watched, corrected, read, improvised, or absorbed from an institution. It can hold what a nutrition study was never designed to hold.</p>\n<p>It can record that a dish survives while the person who made it does not: a link with no named teacher, and a plain statement of what was lost and who still carries the rest.</p>\n<p>It can record collective transmission. If children learn a step from older children on a kitchen rota, that is neither “taught by an adult” nor “unknown.” It needs a name of its own.</p>\n<p>And it can attach a child’s words to a step. Imagine a child who says, “At home my mother put the green leaves in; here it is only beans.” In an archive like this, that child is a source, not an anecdote.</p>\n<p>Orphanage foodways are scattered in the research, but they are not absent. We have measured what is on the plate and what is missing from it. Now and then, someone has asked the children. We should also be recording who cooked the food, who taught them, over what fire, with what water, and what the child remembers.</p>\n<div class=\"ag-fw-box\">\n<p><strong>Document a Foodway (Open Access — No Coding Required):</strong> This essay served as the first pilot test for <strong>Foodway Record v0.6</strong> (part of the SARAH / Edible Archives project). You can view the structured pilot record built from the Kampala children’s homes section in <a href=\"https://github.com/ChicAfricanCulture/foodway-record/blob/main/examples/orphanage-posho.foodway.jsonld\">orphanage-posho.foodway.jsonld</a>, explore the full open-access format on <a href=\"https://github.com/ChicAfricanCulture/foodway-record\">GitHub</a>, or create your own Foodway Record in minutes using the plain-English <a href=\"https://chicafricanculture.github.io/foodway-record/builder.html\">Foodway Record Form Builder</a>.</p>\n</div>\n<h2>References</h2>\n<ul class=\"ag-fw-refs\">\n<li>Ali et al. (2018). <a href=\"https://doi.org/10.1186/s40795-018-0240-0\">Nutritional status and dietary diversity of orphan and non-orphan children under five years: a comparative study in the Brong Ahafo region of Ghana</a>. <em>BMC Nutrition</em>.</li>\n<li>Challe, J. F. X., Niehof, A., and Struik, P. C. (2011). <a href=\"https://doi.org/10.2989/16085906.2011.626287\">The significance of gathering wild orchid tubers for orphan household livelihoods in a context of HIV/AIDS in Tanzania</a>. <em>African Journal of AIDS Research</em>, 10(3), 207–218.</li>\n<li>Colby-Newton, M. (2006). <a href=\"https://digitalcollections.sit.edu/isp_collection/256\">Raising the Future: An Introduction to Three Organizations Caring for Orphans and Vulnerable Children Using the Cluster Foster Care Model in Kwa-Zulu Natal</a>. Independent Study Project, SIT Study Abroad. Food passages on pages 39 and 42.</li>\n<li>Dorrer, McIntosh, Punch, et al. (2010). <a href=\"https://doi.org/10.1080/14733285.2010.494863\">Children and food practices in residential care: ambivalence in the ‘institutional’ home</a>. <em>Children’s Geographies</em>.</li>\n<li>Izuka, M. O., Olatona, F. A., Adeniyi, O. F., and Onajole, A. T. (2021). <a href=\"https://doi.org/10.4314/jcmphc.v33i1.7\">Nutritional status of under-five children living in orphanages compared with their counterparts living with their families in host communities in Lagos State</a>. <em>Journal of Community Medicine and Primary Health Care</em>, 33(1).</li>\n<li>McCarthy, A. E. (2010). <a href=\"https://researchspace.ukzn.ac.za/server/api/core/bitstreams/55d3e12a-df8d-480b-b39e-e512952a07e2/content\">An Exploratory Study of the Non-Kin Models of Care Available to Orphans and Vulnerable Children Affected by HIV/AIDS in KwaZulu-Natal</a>. Master’s thesis, University of KwaZulu-Natal.</li>\n<li>Nix, E., Nabukwangwa, W., Mwitari, J., et al. (2024). <a href=\"https://doi.org/10.1088/2752-5309/ad4202\">‘This smoke will finish us’: impacts of cooking with polluting fuels on air quality, health and education in three schools in Nairobi, Kenya</a>. <em>Environmental Research: Health</em>.</li>\n<li>Nweze, I. E., Ibeanu, V. N., Onyia, U., and Onyemaechi, I. T. (2026). <a href=\"https://doi.org/10.1017/jns.2026.10091\">Anthropometry, energy, and nutrient intake of orphanage children (2–5 years) in eastern and western district of Kogi state</a>. <em>Journal of Nutritional Science</em>, 15, e28.</li>\n<li>Vogt, L. E., Rukooko, B., Iversen, P. O., and Eide, W. B. (2016). <a href=\"https://doi.org/10.1186/s12914-016-0086-y\">Human rights dimensions of food, health and care in children’s homes in Kampala, Uganda: a qualitative study</a>. <em>BMC International Health and Human Rights</em>.</li>\n</ul>\n<br /><div class=\"blogger-post-footer\">African Culture is World Heritage.</div>",
+      "plain_text_content": "The Foodways We Didn't Think to Document: What Children in Orphanages Actually Eat\n\nBy Ivy Newton\n\nUgali being turned on the stove. The dough is stiff enough that the pot has to be held still.\n\nPicture record\n\nWhat is seen: A coarse, off-white dough in a deep steel pot on a stove. One hand grips a wooden paddle low, near the food. Another holds the pot with a towel.\n\nWhat it shows: Ugali partway through cooking, still rough and not yet a smooth mound.\n\nFrequently Asked Questions\n\nWhat do children in African orphanages actually eat?\n\nMeals vary widely by region and home. Studies document cassava flour, fish, and beans in Kogi State, Nigeria; posho (maize meal) and beans in children’s homes in Kampala, Uganda; and traditional Zulu dishes such as puthu (crumbly maize porridge), samp and beans, rice, curried beans, and bread with peanut butter in KwaZulu-Natal, South Africa.\n\nDo children in African orphanages always have worse nutrition than children living with families?\n\nNo. The research shows a mixed picture. A Lagos study found lower wasting among children under five in orphanages (5.6%) than in neighboring families (14.4%), and a Ghana study found more varied diets among orphans under five. At the same time, a 2026 study in Kogi State, Nigeria found iron and calcium shortfalls across ages and lower energy intake among four- and five-year-olds.\n\nWhy are orphanage meals considered an African foodway?\n\nInstitutional meals carry cooking technique, cultural choices, and memory—not just calories. Some homes deliberately serve traditional dishes so children stay connected to family meals, resident girls in Kampala offered a cook’s criticism of how beans were fried, and in Tanzania’s Southern Highlands, children heading orphan households gathered and sold wild orchid tubers to buy food.\n\nWhat is still missing from research on orphanage food?\n\nMost studies measure intake without recording who taught the cooks, how kitchens handle firewood, water, and smoke, or whether institutional menus match what children ate at home before separation. Open-access documentation formats like Foodway Record are designed to capture both what is known and what was never asked.\n\nWhen we picture an orphanage, we picture absence. The missing parents, the institutional corridor, the bunk bed, the loss. And the food, if we picture it at all, is sterile by association: something reconstituted, something handed out, something that belongs to no one.\n\nMuch of the research I found asks one question about that food: are the children getting enough? It is a necessary question. A few studies go further and ask children what they think of their meals. What I could rarely find was the rest of the story: who taught the cook, how the dish was made, and whether it resembles what the child ate at home.\n\nThis post pulls together some of what is scattered. It argues that orphanage foodways deserve to be documented, not despite the loss, but including it.\n\nThe nutrition studies tell a real but mixed story\n\nStart with Kogi State, Nigeria, where a 2026 study surveyed 120 children aged two to five in 15 orphanages. Researchers weighed the food of 23 of them over three days.\n\nIn that small group, four-year-olds got about 74% of the recommended energy and five-year-olds about 64%. Two- and three-year-olds got more than the recommended amount. Iron fell short at every age, and calcium reached less than half the recommendation.\n\nThe authors point to heavy reliance on cassava flour, too little protein food, and few fruits and vegetables. Yet caregivers in the same study reported fish every day for 78% of the children and beans for 62%. The plate is harder to read than the summary suggests.\n\nNor do orphanage children always fare worse than their neighbors. In Lagos, researchers compared 180 children under five in orphanages with 180 living with families nearby. Wasting affected 5.6% of the orphanage children and 14.4% of the others. In Ghana, orphans under five had more varied diets than children who were not orphans.\n\nThese findings matter. But notice what the method is not built to see. Cassava flour is not only a source of starch. It is a food with a technique, a history, and a regional grammar. A nutrition table can record its inadequacy without recording its meaning.\n\nA menu with a reason\n\nA different kind of record comes from KwaZulu-Natal, South Africa. In November 2006, an American undergraduate, Madelaine Colby-Newton, visited children’s homes there and asked their staff how the children were being raised.\n\nAt God’s Golden Acre, a volunteer named Caroline Horn told her the children ate five times a day: breakfast, lunch, dinner, and two snacks. Horn described the food as traditional Zulu. She listed rice, puthu (a crumbly maize porridge), porridge, samp and beans, and curried beans, with chicken three times a week and beef curry now and then. Bread and peanut butter was a common snack.\n\nThe detail that should stop you is the reason. Some of the children went back to their families on weekends and holidays. As Horn explained it, the home’s leaders wanted the children’s eating to stay consistent, so that they would not grow used to unfamiliar food.\n\nHorn herself had doubts about the diet. She called it “very high in carbohydrates; not too good for them.” So the same menu could be a nutritional worry and a cultural choice at once.\n\nAt a second home, Kenosis, the director said that Zulu foster mothers chose what to serve, and that it was usually traditional Zulu food.\n\nThis is thin evidence, and it should be read that way. It is a student paper built on short conversations with staff. The author warns readers about her own bias, and Horn had been in the country about two months. No child or cook is heard from. It shows a home giving a reason for its menu that was not about nutrition. It does not show that a food tradition was successfully passed on.\n\nA 2010 master’s thesis by Ashling McCarthy adds another glimpse from the same province. At a foster home called Siyaphambili, the foster mother generally did the cooking. Foster parents took the children grocery shopping and let them help choose the week’s food. The children were overwhelmed at first by having a say. One foster father contrasted this with institutions, where meals were planned without asking them.\n\nWhat the children say\n\nChildren’s voices are not missing from the research, but they are easy to overlook. In 2013, researchers held group discussions with 43 girls aged 12 to 17 in five children’s homes in Kampala, Uganda.\n\nThe most common dish was posho (maize meal) and beans. In two homes, girls said they were tired of it. In one of those, the younger girls reported eating only once a day. In the other, girls said that asking for more could get them chased away or beaten.\n\nThe homes were not all alike. Girls at one said they were content with how the food tasted. At another, most liked it, though some complained that the beans were not fried properly. That is a cook’s criticism. It is also exactly the kind of knowledge a nutrition table has no place for.\n\nResearch on food practices in residential care makes a related point. Staff worked hard to make a children’s home feel like a family home, but children could still find those routines constraining. A meal can be meant as comfort and received as a rule.\n\nChildren who bring in the food\n\nA third strand, from Tanzania, stretches the category further. In 2006 and 2007, researchers surveyed 152 households in three villages in the Southern Highlands. Children orphaned by AIDS headed 57 of them.\n\nThose children gathered and sold the edible tubers of wild orchids. Almost all of their households depended on that cash to buy food throughout the year. They spent more time gathering than children in the other households did, and they owned less.\n\nThis is not orphanage food. But it is an orphan foodway, and it corrects a picture of children only as people who are fed. Here they are gatherers, sellers, and providers.\n\nIt should not be romanticized. The researchers concluded that the work helped these children survive but did not lift them out of poverty.\n\nWhat I could not find\n\nMy search was not exhaustive, and there may be work I missed. But in the sources gathered here, three things are absent or nearly so.\n\nWho taught the dish. A few sources say who chose or cooked the food. None that I read says who taught that person, or whether the children were learning to make it themselves.\n\nHow the food was cooked. I found no study of an orphanage kitchen that records the fuel, the water, the hours, and the smoke together. The clues come sideways. At one Kampala home, girls said that a shortage of firewood for boiling water was the main obstacle to clean drinking water.\n\nThese questions are being asked about schools. In three Nairobi schools, researchers found that pollution in the kitchens tripled during cooking, and catering staff reported wheezing. An orphanage kitchen deserves the same attention.\n\nHow it compares with home. The KwaZulu-Natal account says a home wanted its food to match what children ate with their families. Nobody in that account checked whether it did. We do not know whether the dish survived the move or was replaced.\n\nWhy this matters, and how to document it\n\nThe reason to document orphanage foodways is not sentimental. Food can be one of the threads between a child’s life before and after separation, and an institution’s choices may keep that thread or break it. We cannot tell which is happening, or where, or why, from records of intake alone.\n\nThis is where a documentation schema earns its keep. An archive built for lineage asks who taught whom, and whether the knowledge was taught, watched, corrected, read, improvised, or absorbed from an institution. It can hold what a nutrition study was never designed to hold.\n\nIt can record that a dish survives while the person who made it does not: a link with no named teacher, and a plain statement of what was lost and who still carries the rest.\n\nIt can record collective transmission. If children learn a step from older children on a kitchen rota, that is neither “taught by an adult” nor “unknown.” It needs a name of its own.\n\nAnd it can attach a child’s words to a step. Imagine a child who says, “At home my mother put the green leaves in; here it is only beans.” In an archive like this, that child is a source, not an anecdote.\n\nOrphanage foodways are scattered in the research, but they are not absent. We have measured what is on the plate and what is missing from it. Now and then, someone has asked the children. We should also be recording who cooked the food, who taught them, over what fire, with what water, and what the child remembers.\n\nDocument a Foodway (Open Access — No Coding Required): This essay served as the first pilot test for Foodway Record v0.6 (part of the SARAH / Edible Archives project). You can view the structured pilot record built from the Kampala children’s homes section in orphanage-posho.foodway.jsonld, explore the full open-access format on GitHub, or create your own Foodway Record in minutes using the plain-English Foodway Record Form Builder.\n\nReferences\n\nAli et al. (2018). Nutritional status and dietary diversity of orphan and non-orphan children under five years: a comparative study in the Brong Ahafo region of Ghana. BMC Nutrition.\n\nChalle, J. F. X., Niehof, A., and Struik, P. C. (2011). The significance of gathering wild orchid tubers for orphan household livelihoods in a context of HIV/AIDS in Tanzania. African Journal of AIDS Research, 10(3), 207–218.\n\nColby-Newton, M. (2006). Raising the Future: An Introduction to Three Organizations Caring for Orphans and Vulnerable Children Using the Cluster Foster Care Model in Kwa-Zulu Natal. Independent Study Project, SIT Study Abroad. Food passages on pages 39 and 42.\n\nDorrer, McIntosh, Punch, et al. (2010). Children and food practices in residential care: ambivalence in the ‘institutional’ home. Children’s Geographies.\n\nIzuka, M. O., Olatona, F. A., Adeniyi, O. F., and Onajole, A. T. (2021). Nutritional status of under-five children living in orphanages compared with their counterparts living with their families in host communities in Lagos State. Journal of Community Medicine and Primary Health Care, 33(1).\n\nMcCarthy, A. E. (2010). An Exploratory Study of the Non-Kin Models of Care Available to Orphans and Vulnerable Children Affected by HIV/AIDS in KwaZulu-Natal. Master’s thesis, University of KwaZulu-Natal.\n\nNix, E., Nabukwangwa, W., Mwitari, J., et al. (2024). ‘This smoke will finish us’: impacts of cooking with polluting fuels on air quality, health and education in three schools in Nairobi, Kenya. Environmental Research: Health.\n\nNweze, I. E., Ibeanu, V. N., Onyia, U., and Onyemaechi, I. T. (2026). Anthropometry, energy, and nutrient intake of orphanage children (2–5 years) in eastern and western district of Kogi state. Journal of Nutritional Science, 15, e28.\n\nVogt, L. E., Rukooko, B., Iversen, P. O., and Eide, W. B. (2016). Human rights dimensions of food, health and care in children’s homes in Kampala, Uganda: a qualitative study. BMC International Health and Human Rights.",
+      "word_count": 2215,
+      "year": 2026,
+      "month": 12,
+      "thumbnail_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj85rKlGnxGx_wk4yU3d0gEFirZNbRI7HwgiozEPOv5oHnAwqQe6iZzC8TCGPlo1GtyThpM0qnQhriWlgjNPJu4vmjZczuchbjtcrzxsf04EmZw3arxKsk3BR0sEyBjzl6w6lqAfDUlHg3qP89TYxH7vcelhGWCEkMXM1i44yVCZRqclK-wymZCqHt4Yr-E/s72-c/ugali-stirring-wooden-paddle-steel-pot.jpg",
+      "image_urls": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj85rKlGnxGx_wk4yU3d0gEFirZNbRI7HwgiozEPOv5oHnAwqQe6iZzC8TCGPlo1GtyThpM0qnQhriWlgjNPJu4vmjZczuchbjtcrzxsf04EmZw3arxKsk3BR0sEyBjzl6w6lqAfDUlHg3qP89TYxH7vcelhGWCEkMXM1i44yVCZRqclK-wymZCqHt4Yr-E/s1600/ugali-stirring-wooden-paddle-steel-pot.jpg"
+      ],
+      "primary_geographic_focus": "Pan-African",
+      "ingredient_or_dish_mentions": [
+        "beans",
+        "maize/corn",
+        "cassava",
+        "porridge",
+        "bread",
+        "fish",
+        "groundnut/peanut",
+        "pap/maize porridge",
+        "rice",
+        "ugali"
+      ],
+      "content_type": "essay",
+      "estimated_reading_time_minutes": 11.1,
+      "has_images": "yes",
+      "decade": "2020s",
+      "image_count": 1,
+      "external_link_count": 21,
+      "external_domains": [
+        "chicafricanculture.github.io",
+        "digitalcollections.sit.edu",
+        "doi.org",
+        "github.com",
+        "researchspace.ukzn.ac.za"
+      ],
+      "has_citations_or_references": "yes",
+      "reference_count": 9,
+      "content_sha256": "b03d73d37d5ed4811c17dd424bc80068667fdd4a2ac33d27bbed1166eee8e952",
+      "was_updated_after_publish": "no",
+      "url_slug": "the-foodways-we-didnt-think-to-document",
+      "comment_count": 0,
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
+      "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4357167068038595034",
+      "author_uri": "http://www.blogger.com/profile/18096781687862726035",
+      "label_count": 9,
+      "excerpt": "The Foodways We Didn't Think to Document: What Children in Orphanages Actually Eat By Ivy Newton Ugali being turned on the stove. The dough is stiff enough that the pot has to be held still. Picture record What is seen: A coarse, off-white dough in a deep steel pot on a stove. One hand grips a…",
+      "published_year_month": "2026-12",
+      "published_day_of_week": "Sunday",
+      "updated_year": 2026,
+      "days_between_publish_and_update": 0.0,
+      "char_count": 13213,
+      "paragraph_count": 66,
+      "internal_link_count": 0,
+      "has_recipe_signals": "no",
+      "has_recipe_markup": "no",
+      "has_embedded_video": "no",
+      "plain_text_sha256": "b5da908de64d2c5676940e15233d5779b7194af9ad6e88a3d5c81881e42bede6",
+      "duplicate_blocks_removed": 0,
+      "geographic_focus_basis": "named in labels",
+      "content_type_basis": "default reflective/analytical post",
+      "research_themes": [
+        "health_illness_healing_and_care"
+      ],
+      "research_theme_count": 1
+    },
+    {
+      "post_id": "6402458986748151665",
+      "title": "South African Mealie Bread (Mieliebrood) From a Box of Cornbread Mix",
+      "published_date": "2026-12-25T07:00:00.000-05:00",
+      "updated_date": "2026-12-25T07:00:00.123-05:00",
+      "url": "https://www.theafricangourmet.com/2026/12/how-box-of-jiffy-corn-muffin-mix-makes.html",
+      "author": "Ivy Newton",
+      "labels": [
+        "Breads and Porridges",
+        "Mealie Bread",
+        "Recipes",
+        "South Africa",
+        "Southern Africa"
+      ],
+      "full_html_content": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Recipe\",\n  \"name\": \"South African Mealie Bread (Mieliebrood) From a Box of Cornbread Mix\",\n  \"description\": \"A box of cornbread mix, prepared with egg and milk, plus one can of creamed corn, steamed in soup mugs in a microwave rice steamer for 10 minutes per mug.\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Ivy Newton\"\n  },\n  \"image\": [\n    \"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiE9gdekdb3hsVaGZaqtP_nf347wDPTd7C9Bzbf1_TwiMLM2ZQ2JYjpoibBffRs-n21AqsDGrFHr1YCYS-qOSh6hX5sfFKG8XgicohHaVsoLYUSh2Wfgv9wYftn-rNLSuQNL_-ogr6M0OqGRavB2oC7epnZiEOeAqJ6nE3yh_VOCAKt-6ottOuNBaUYB56b/s4032/corn%20corbread%20south%20africa.jpg\",\n    \"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwIROQmxh5YQMuqJ3V4Y4JdoJ4sStv4v4Xlu9eaQgIVxNltW9xYNUSXMP_UoNICWvbx0avXO7SvI_0qS1_Mgx_Q9fAdxYcjtWMGsWjj96AGpGRIPllpGafeGAQGBRCWfr3phk_H2MRsywRry-CJYRJPW5cbAFw4Jcg3aqCdBM3uFL24BIsxZJAtwuXdzAY/s5715/South%20African%20mealie%20bread%20with%20Cornbread%20Mix.jpg\"\n  ],\n  \"prepTime\": \"PT5M\",\n  \"cookTime\": \"PT10M\",\n  \"recipeYield\": \"2 mugs\",\n  \"recipeCuisine\": \"South African\",\n  \"recipeCategory\": \"Bread\",\n  \"recipeIngredient\": [\n    \"1 box (8.5 oz) cornbread mix\",\n    \"1 egg (per package directions)\",\n    \"1/3 cup milk (per package directions)\",\n    \"1 can creamed corn\",\n    \"1 finely chopped jalapeño (optional)\",\n    \"Salted butter, to serve\"\n  ],\n  \"recipeInstructions\": [\n    {\"@type\": \"HowToStep\", \"name\": \"Make the base batter\", \"text\": \"Stir together the cornbread mix, egg, and milk according to the package directions.\"},\n    {\"@type\": \"HowToStep\", \"name\": \"Add the corn\", \"text\": \"Fold in the whole can of creamed corn until evenly mixed. If you are using jalapeño, fold that in too.\"},\n    {\"@type\": \"HowToStep\", \"name\": \"Fill the mugs\", \"text\": \"Divide the batter between 2 soup mugs, filling each only halfway.\"},\n    {\"@type\": \"HowToStep\", \"name\": \"Steam\", \"text\": \"Set one mug in a microwave rice steamer. Microwave for 10 minutes, until the bread is set and moist. Repeat with the second mug.\"},\n    {\"@type\": \"HowToStep\", \"name\": \"Serve\", \"text\": \"Serve warm with salted butter, alongside grilled chicken or beef, or next to a simple bowl of beans or greens.\"}\n  ]\n}\n</script>\n<p>I stirred a whole can of creamed corn into a box of cornbread mix, filled a soup mug halfway, and set it in the rice steamer that goes in my microwave. I microwaved it for 10 minutes, and it came out beautifully. It was very moist, and it tasted excellent.</p><table align=\"center\" cellpadding=\"0\" cellspacing=\"0\" class=\"tr-caption-container\" style=\"margin-left: auto; margin-right: auto;\"><tbody><tr><td style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAgGWWtB8LgIFlf1colfWZhsISw7rb4ykqKN6kBKdWoMqPq-Sa4y1-TG1k-lAoUaPfkYMGnyOFTyIo8JyDIwobnyvzR6KDZtloXWbsGiyzDal7OpfDof7oYTVb8XgG01wg7OoHOp3g-Y5d8PdrnV4QiAhTaB5sNnwy4gmTnZoHX3HJi4eurzhkYt-viixR/s2000/Box%20of%20Cornbread%20Mix%20Makes%20South%20African%20Mealie%20Bread.jpg\" imageanchor=\"1\" style=\"margin-left: auto; margin-right: auto;\"><img alt=\"Box of Cornbread Mix Makes Real South African Mealie Bread\" border=\"0\" data-original-height=\"2000\" data-original-width=\"1500\" height=\"640\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAgGWWtB8LgIFlf1colfWZhsISw7rb4ykqKN6kBKdWoMqPq-Sa4y1-TG1k-lAoUaPfkYMGnyOFTyIo8JyDIwobnyvzR6KDZtloXWbsGiyzDal7OpfDof7oYTVb8XgG01wg7OoHOp3g-Y5d8PdrnV4QiAhTaB5sNnwy4gmTnZoHX3HJi4eurzhkYt-viixR/w480-h640/Box%20of%20Cornbread%20Mix%20Makes%20South%20African%20Mealie%20Bread.jpg\" title=\"Box of Cornbread Mix Makes Real South African Mealie Bread\" width=\"480\" /></a></td></tr><tr><td class=\"tr-caption\" style=\"text-align: center;\">Box of Cornbread Mix Makes Steamed South African Mealie Bread</td></tr></tbody></table>\n<h2>Why is cornmeal used in both American cornbread and South African mealie bread?</h2>\n<p>South Africans steam mealie bread, or mieliebrood, for about 90 minutes. I did it in my microwave rice steamer in 10.</p>\n<p>Strip away the unfamiliar name, and a traditional South African mealie bread recipe has the exact architecture of a classic box of cornbread mix. Both are built on the same foundation: cornmeal, flour, a touch of sweetness, milk, and egg. Living in South Florida, I know \"corny\" cornbread when I see it. The real difference is a lot more corn.</p>\n<a name='more'></a>\n\n<p>Everyday South African recipes often fold in a tin of creamed sweetcorn. That is all I added: one whole can. The bread has a lot more moisture than ordinary cornbread, and that soft, moist crumb is what makes it mealie bread. A finely chopped jalapeño is my own touch, if I want a little heat; it is optional, and I left it out of this batch.</p><p><table align=\"center\" cellpadding=\"0\" cellspacing=\"0\" class=\"tr-caption-container\" style=\"margin-left: auto; margin-right: auto;\"><tbody><tr><td style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiE9gdekdb3hsVaGZaqtP_nf347wDPTd7C9Bzbf1_TwiMLM2ZQ2JYjpoibBffRs-n21AqsDGrFHr1YCYS-qOSh6hX5sfFKG8XgicohHaVsoLYUSh2Wfgv9wYftn-rNLSuQNL_-ogr6M0OqGRavB2oC7epnZiEOeAqJ6nE3yh_VOCAKt-6ottOuNBaUYB56b/s4032/corn%20corbread%20south%20africa.jpg\" style=\"margin-left: auto; margin-right: auto;\"><img alt=\"Box of Cornbread Mix Makes Real South African Mealie Bread\" border=\"0\" data-original-height=\"4032\" data-original-width=\"3024\" height=\"1200\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiE9gdekdb3hsVaGZaqtP_nf347wDPTd7C9Bzbf1_TwiMLM2ZQ2JYjpoibBffRs-n21AqsDGrFHr1YCYS-qOSh6hX5sfFKG8XgicohHaVsoLYUSh2Wfgv9wYftn-rNLSuQNL_-ogr6M0OqGRavB2oC7epnZiEOeAqJ6nE3yh_VOCAKt-6ottOuNBaUYB56b/s1200/corn%20corbread%20south%20africa.jpg\" style=\"height: auto; max-width: 100%;\" title=\"Box of Cornbread Mix Makes Real South African Mealie Bread\" width=\"900\" /></a></td></tr><tr><td class=\"tr-caption\" style=\"text-align: center;\">Box of Cornbread Mix in the Air Fryer Makes Real South African Mealie Bread</td></tr></tbody></table></p><div class=\"separator\" style=\"clear: both; text-align: center;\">\n\n</div><p></p>\n<p>Mealie bread is everyday food in South Africa, sweet and savory, made with maize, or mealies. The traditional method is to steam it in a greased tin set inside a covered pot of water, often for about 90 minutes. Some families wrap the batter in corn husks and steam those instead. I used a soup mug and a microwave rice steamer.</p>\n<p>That is literally a box of cornbread mix with a can of creamed corn stirred into it. You do not need to hunt down a specialty market or buy an ingredient you will only use once to cook from the continent. Africa is not worlds away—it is already sitting on the middle shelf of your pantry.</p>\n<h2>How do you make steamed South African mealie bread in the microwave?</h2>\n<p>This is the recipe I made: one box of cornbread mix, prepared with the egg and milk on the package, plus one can of creamed corn. I divided the batter between two soup mugs, filling each only halfway, and steamed each mug in a microwave rice steamer for 10 minutes.</p>\n<h3>Ingredients</h3>\n<p>1 box (8.5 oz) cornbread mix</p>\n<p>1 egg (per package directions)</p>\n<p>1/3 cup milk (per package directions)</p>\n<p>1 can creamed corn</p>\n<p>1 finely chopped jalapeño (optional)</p>\n<p>Salted butter, to serve</p>\n<h3>Method</h3>\n<p>Make the base batter: Stir together the cornbread mix, egg, and milk according to the package directions.</p>\n<p>Add the corn: Fold in the whole can of creamed corn until evenly mixed. If you are using jalapeño, fold that in too.</p>\n<p>Fill the mugs: Divide the batter between 2 soup mugs, filling each only halfway.</p>\n<p>Steam: Set one mug in a microwave rice steamer filed 1/4 way with tap water. Microwave the soup mug inside the rice steamer for 10 minutes, until the cornbread is set and moist, the bottom will be more of a steamed pudding consistency and the top, fluffy moist corny cornbread. Repeat with the second mug.</p>\n<p>Serve: Serve warm with salted butter, alongside grilled chicken or beef, or next to a simple bowl of beans or greens.</p>\n<div class=\"separator\" style=\"clear: both; text-align: center;\">\n<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwIROQmxh5YQMuqJ3V4Y4JdoJ4sStv4v4Xlu9eaQgIVxNltW9xYNUSXMP_UoNICWvbx0avXO7SvI_0qS1_Mgx_Q9fAdxYcjtWMGsWjj96AGpGRIPllpGafeGAQGBRCWfr3phk_H2MRsywRry-CJYRJPW5cbAFw4Jcg3aqCdBM3uFL24BIsxZJAtwuXdzAY/s5715/South%20African%20mealie%20bread%20with%20Cornbread%20Mix.jpg\" style=\"margin-left: 1em; margin-right: 1em;\"><img alt=\"A Box of Cornbread Mix Makes Real South African Mealie Bread\" border=\"0\" data-original-height=\"5715\" data-original-width=\"3781\" height=\"1200\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwIROQmxh5YQMuqJ3V4Y4JdoJ4sStv4v4Xlu9eaQgIVxNltW9xYNUSXMP_UoNICWvbx0avXO7SvI_0qS1_Mgx_Q9fAdxYcjtWMGsWjj96AGpGRIPllpGafeGAQGBRCWfr3phk_H2MRsywRry-CJYRJPW5cbAFw4Jcg3aqCdBM3uFL24BIsxZJAtwuXdzAY/s1200/South%20African%20mealie%20bread%20with%20Cornbread%20Mix.jpg\" style=\"height: auto; max-width: 100%;\" title=\"A Box of Cornbread Mix Makes Real South African Mealie Bread\" width=\"794\" /></a>\n</div>\n<p style=\"text-align: center;\">A Box of Cornbread Mix Makes South African Mealie Bread</p>\n<h3>What if I don't have a microwave rice steamer?</h3>\n<p>You can still steam the mug in the microwave without a rice steamer: cover it loosely with a microwave-safe plate and heat until a toothpick comes out clean. Microwaves vary, so start checking a little before the 10-minute mark.</p>\n<p>If you would rather air-fry, divide the batter among silicone cups and cook at 320°F to 330°F for about 15 to 18 minutes, until a toothpick comes out clean. I have not tested the air-fryer method with this creamed-corn batter, so treat that time as a starting point.</p><div class=\"blogger-post-footer\">African Culture is World Heritage.</div>",
+      "plain_text_content": "I stirred a whole can of creamed corn into a box of cornbread mix, filled a soup mug halfway, and set it in the rice steamer that goes in my microwave. I microwaved it for 10 minutes, and it came out beautifully. It was very moist, and it tasted excellent.\n\nBox of Cornbread Mix Makes Steamed South African Mealie Bread\n\nWhy is cornmeal used in both American cornbread and South African mealie bread?\n\nSouth Africans steam mealie bread, or mieliebrood, for about 90 minutes. I did it in my microwave rice steamer in 10.\n\nStrip away the unfamiliar name, and a traditional South African mealie bread recipe has the exact architecture of a classic box of cornbread mix. Both are built on the same foundation: cornmeal, flour, a touch of sweetness, milk, and egg. Living in South Florida, I know \"corny\" cornbread when I see it. The real difference is a lot more corn.\n\nEveryday South African recipes often fold in a tin of creamed sweetcorn. That is all I added: one whole can. The bread has a lot more moisture than ordinary cornbread, and that soft, moist crumb is what makes it mealie bread. A finely chopped jalapeño is my own touch, if I want a little heat; it is optional, and I left it out of this batch.\n\nBox of Cornbread Mix in the Air Fryer Makes Real South African Mealie Bread\n\nMealie bread is everyday food in South Africa, sweet and savory, made with maize, or mealies. The traditional method is to steam it in a greased tin set inside a covered pot of water, often for about 90 minutes. Some families wrap the batter in corn husks and steam those instead. I used a soup mug and a microwave rice steamer.\n\nThat is literally a box of cornbread mix with a can of creamed corn stirred into it. You do not need to hunt down a specialty market or buy an ingredient you will only use once to cook from the continent. Africa is not worlds away—it is already sitting on the middle shelf of your pantry.\n\nHow do you make steamed South African mealie bread in the microwave?\n\nThis is the recipe I made: one box of cornbread mix, prepared with the egg and milk on the package, plus one can of creamed corn. I divided the batter between two soup mugs, filling each only halfway, and steamed each mug in a microwave rice steamer for 10 minutes.\n\nIngredients\n\n1 box (8.5 oz) cornbread mix\n\n1 egg (per package directions)\n\n1/3 cup milk (per package directions)\n\n1 can creamed corn\n\n1 finely chopped jalapeño (optional)\n\nSalted butter, to serve\n\nMethod\n\nMake the base batter: Stir together the cornbread mix, egg, and milk according to the package directions.\n\nAdd the corn: Fold in the whole can of creamed corn until evenly mixed. If you are using jalapeño, fold that in too.\n\nFill the mugs: Divide the batter between 2 soup mugs, filling each only halfway.\n\nSteam: Set one mug in a microwave rice steamer filed 1/4 way with tap water. Microwave the soup mug inside the rice steamer for 10 minutes, until the cornbread is set and moist, the bottom will be more of a steamed pudding consistency and the top, fluffy moist corny cornbread. Repeat with the second mug.\n\nServe: Serve warm with salted butter, alongside grilled chicken or beef, or next to a simple bowl of beans or greens.\n\nA Box of Cornbread Mix Makes South African Mealie Bread\n\nWhat if I don't have a microwave rice steamer?\n\nYou can still steam the mug in the microwave without a rice steamer: cover it loosely with a microwave-safe plate and heat until a toothpick comes out clean. Microwaves vary, so start checking a little before the 10-minute mark.\n\nIf you would rather air-fry, divide the batter among silicone cups and cook at 320°F to 330°F for about 15 to 18 minutes, until a toothpick comes out clean. I have not tested the air-fryer method with this creamed-corn batter, so treat that time as a starting point.",
+      "word_count": 687,
+      "year": 2026,
+      "month": 12,
+      "thumbnail_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAgGWWtB8LgIFlf1colfWZhsISw7rb4ykqKN6kBKdWoMqPq-Sa4y1-TG1k-lAoUaPfkYMGnyOFTyIo8JyDIwobnyvzR6KDZtloXWbsGiyzDal7OpfDof7oYTVb8XgG01wg7OoHOp3g-Y5d8PdrnV4QiAhTaB5sNnwy4gmTnZoHX3HJi4eurzhkYt-viixR/s72-w480-h640-c/Box%20of%20Cornbread%20Mix%20Makes%20South%20African%20Mealie%20Bread.jpg",
+      "image_urls": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAgGWWtB8LgIFlf1colfWZhsISw7rb4ykqKN6kBKdWoMqPq-Sa4y1-TG1k-lAoUaPfkYMGnyOFTyIo8JyDIwobnyvzR6KDZtloXWbsGiyzDal7OpfDof7oYTVb8XgG01wg7OoHOp3g-Y5d8PdrnV4QiAhTaB5sNnwy4gmTnZoHX3HJi4eurzhkYt-viixR/w480-h640/Box%20of%20Cornbread%20Mix%20Makes%20South%20African%20Mealie%20Bread.jpg",
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiE9gdekdb3hsVaGZaqtP_nf347wDPTd7C9Bzbf1_TwiMLM2ZQ2JYjpoibBffRs-n21AqsDGrFHr1YCYS-qOSh6hX5sfFKG8XgicohHaVsoLYUSh2Wfgv9wYftn-rNLSuQNL_-ogr6M0OqGRavB2oC7epnZiEOeAqJ6nE3yh_VOCAKt-6ottOuNBaUYB56b/s1200/corn%20corbread%20south%20africa.jpg",
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwIROQmxh5YQMuqJ3V4Y4JdoJ4sStv4v4Xlu9eaQgIVxNltW9xYNUSXMP_UoNICWvbx0avXO7SvI_0qS1_Mgx_Q9fAdxYcjtWMGsWjj96AGpGRIPllpGafeGAQGBRCWfr3phk_H2MRsywRry-CJYRJPW5cbAFw4Jcg3aqCdBM3uFL24BIsxZJAtwuXdzAY/s1200/South%20African%20mealie%20bread%20with%20Cornbread%20Mix.jpg"
+      ],
+      "primary_geographic_focus": "South Africa",
+      "ingredient_or_dish_mentions": [
+        "maize/corn",
+        "bread",
+        "rice",
+        "soup",
+        "eggs",
+        "milk",
+        "butter/ghee"
+      ],
+      "content_type": "recipe",
+      "estimated_reading_time_minutes": 3.4,
+      "has_images": "yes",
+      "decade": "2020s",
+      "image_count": 3,
+      "external_link_count": 3,
+      "external_domains": [
+        "blogger.googleusercontent.com"
+      ],
+      "has_citations_or_references": "no",
+      "reference_count": 0,
+      "content_sha256": "28cd428dcb2bc4a7cd145719e6412c5b3b50782fe0859872191441e3ac811b08",
+      "was_updated_after_publish": "no",
+      "url_slug": "how-box-of-jiffy-corn-muffin-mix-makes",
+      "comment_count": 0,
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
+      "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6402458986748151665",
+      "author_uri": "http://www.blogger.com/profile/18096781687862726035",
+      "label_count": 5,
+      "excerpt": "I stirred a whole can of creamed corn into a box of cornbread mix, filled a soup mug halfway, and set it in the rice steamer that goes in my microwave. I microwaved it for 10 minutes, and it came out beautifully. It was very moist, and it tasted excellent. Box of Cornbread Mix Makes Steamed South…",
+      "published_year_month": "2026-12",
+      "published_day_of_week": "Friday",
+      "updated_year": 2026,
+      "days_between_publish_and_update": 0.0,
+      "char_count": 3783,
+      "paragraph_count": 28,
+      "internal_link_count": 0,
+      "has_recipe_signals": "yes",
+      "has_recipe_markup": "yes",
+      "has_embedded_video": "no",
+      "plain_text_sha256": "e4633ea6652df91fc767359476c129ed9d273326fc8c36bc6bcda88c90528311",
+      "duplicate_blocks_removed": 0,
+      "geographic_focus_basis": "named in title",
+      "content_type_basis": "recipe markup on a dish-focused post",
+      "research_themes": [],
+      "research_theme_count": 0
+    },
     {
       "post_id": "2511307712075963667",
       "title": "Who Listens to the Children? What the Children of Mothers Who Sell Sex Eat, and How They Are Fed",
@@ -501,7 +1991,7 @@
       "was_updated_after_publish": "no",
       "url_slug": "who-listens-to-children-what-children",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2511307712075963667",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 8,
@@ -558,10 +2048,10 @@
       "primary_geographic_focus": "African Diaspora",
       "ingredient_or_dish_mentions": [
         "akara",
+        "beans",
         "yam",
         "fritters",
         "maize/corn",
-        "beans",
         "soup",
         "palm oil",
         "salt",
@@ -603,7 +2093,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "the-orishas-at-table-akara-acaraje-and",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5916935102770586045",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 8,
@@ -671,6 +2161,8 @@
         "banana",
         "cassava",
         "coconut",
+        "soup",
+        "stew",
         "coconut milk",
         "fish",
         "milk",
@@ -687,9 +2179,7 @@
         "chicken",
         "butter/ghee",
         "cardamom",
-        "cinnamon",
-        "cumin",
-        "sesame"
+        "cinnamon"
       ],
       "content_type": "recipe",
       "estimated_reading_time_minutes": 14.7,
@@ -731,7 +2221,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "comorian-food-mtsolola-pilao-and-grand",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8265986377959296958",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 14,
@@ -807,7 +2297,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "is-amasi-still-african-if-milk-never",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5666129285475464691",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 7,
@@ -880,7 +2370,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "drying-cerasee-leaves-for-tea-field",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2177800322136936213",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -956,7 +2446,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "when-soil-becomes-enemy-farming-in",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5260874176094695266",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -1021,6 +2511,7 @@
         "domoda",
         "stew",
         "rice",
+        "soup",
         "tomato"
       ],
       "content_type": "ingredient_profile",
@@ -1069,7 +2560,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "domoda-gambias-peanut-stew-from-shell",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8724441342182230001",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -1138,7 +2629,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "from-exhibition-to-viral-feed-turning",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4709945369438012624",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -1192,6 +2683,7 @@
       "primary_geographic_focus": "Bara",
       "ingredient_or_dish_mentions": [
         "zebu/cattle",
+        "fish",
         "beef",
         "rice"
       ],
@@ -1223,7 +2715,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "among-bara-zebu-is-for-big-days-not",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3202218582459883815",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -1285,6 +2777,7 @@
         "beans",
         "stew",
         "cassava",
+        "soup",
         "pork",
         "salt",
         "chicken",
@@ -1324,7 +2817,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "cachupa-cabo-verdes-national-corn-and",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5909143230651224394",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -1423,7 +2916,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "why-some-maasai-and-karamojong-herders",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5302105444138276516",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -1504,7 +2997,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "the-unseen-hands-behind-crimson-cup",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3343863781115540966",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -1559,6 +3052,7 @@
         "pepper/chili",
         "coconut water",
         "coconut",
+        "stew",
         "porridge"
       ],
       "content_type": "cultural_foodways",
@@ -1586,7 +3080,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "what-do-you-feed-someone-with-ebola",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3478960911216370462",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -1660,7 +3154,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "trellis-space-gardening-technology",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1804035527631382560",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -1733,7 +3227,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "cocoyam-ancestral-root-indigenous-names",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7843037594733858542",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -1809,7 +3303,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "protocol-of-ash-alkaline-food-technology",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3580960096947666868",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -1876,7 +3370,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "adhabu-ya-kaburi-zanzibar-clove-system",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7050156807531114744",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -1950,7 +3444,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "imported-eden-indigenous-abundance-african-food-narratives",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8900104691711502923",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2038,7 +3532,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "nigerian-fishing-lake-canoe-dawn",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5615713629500577773",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2122,7 +3616,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "biotech-harvest-seed-sovereignty-organ-era",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2103656346921886847",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2195,7 +3689,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "dried-mango-leaf-tea-mangifera-indica",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2199231966372701745",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2263,7 +3757,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "orchestrated-provisioning-mansa-musa-sahelian-food-empire",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-184548646557162680",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2334,7 +3828,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "terraces-before-rockets-indigenous-african-farming-space-agriculture",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2803561025790522238",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2402,7 +3896,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "stanley-livingstone-expedition-trade-faq-wire-cloth-beads",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2550620584796048234",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2451,6 +3945,7 @@
       "primary_geographic_focus": "Southern Africa",
       "ingredient_or_dish_mentions": [
         "mopane worms",
+        "fish",
         "eggs",
         "salt"
       ],
@@ -2469,7 +3964,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "10-ancient-african-proteins-my",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7190642043128201171",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2536,7 +4031,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "kano-polio-disability-food-access",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7833835009485459889",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2598,7 +4093,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "how-un-peacekeeping-reshapes-daily-food",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5106531976843834486",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2674,7 +4169,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "milton-obote-abolished-ugandas-kingdoms",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4569247298216448173",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2743,7 +4238,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "medicinal-barks-of-west-africa-natural",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2525398770326652791",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -2815,7 +4310,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "the-science-of-groove-how-african-music",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6545205981785408039",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2888,7 +4383,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "how-space-technology-is-revolutionizing",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3418501792872554539",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -2934,6 +4429,7 @@
       ],
       "primary_geographic_focus": "Southern Africa",
       "ingredient_or_dish_mentions": [
+        "fish",
         "marula"
       ],
       "content_type": "essay",
@@ -2953,7 +4449,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "africa-could-you-fit-your-state-inside",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1869063062185933950",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3002,6 +4498,7 @@
       "primary_geographic_focus": "Ghana",
       "ingredient_or_dish_mentions": [
         "meat pie",
+        "fish",
         "pepper/chili",
         "ginger",
         "onion",
@@ -3027,7 +4524,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "ghanaian-meat-pies-air-fryer-african",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6090804544247722893",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3092,7 +4589,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "nyerere-cancelled-african-tribes-in",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4300231420321454604",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -3144,6 +4641,7 @@
       "primary_geographic_focus": "Pan-African",
       "ingredient_or_dish_mentions": [
         "leafy greens",
+        "beans",
         "pumpkin/squash",
         "sweet potato",
         "tomato",
@@ -3173,7 +4671,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "forgotten-superfoods-unlocking-power-of",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2327537572355555226",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -3263,7 +4761,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-nova-scotia-food-culture",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7642229657719604028",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -3335,7 +4833,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "cassava-journey-to-africa",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7738145258415356140",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3422,7 +4920,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "life-on-edge-understanding-subdesert",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5221903446903066199",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -3493,7 +4991,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "folklore-microbiology",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5968995411230081961",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3546,6 +5044,7 @@
         "eggs",
         "ostrich eggs",
         "Bambara groundnut",
+        "fish",
         "chicken",
         "groundnut/peanut"
       ],
@@ -3569,7 +5068,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "ostrich-egg-recipe-from-zimbabwe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6891241299585272902",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3657,7 +5156,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "culinary-study-of-falafel-vs-hush",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1075642024704297479",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 8,
@@ -3738,7 +5237,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "baobabs-unbelievabl",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-137932077964284979",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -3821,7 +5320,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "food-grade-shea-butter-vs-cosmetic-shea",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-623439823485129040",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3870,9 +5369,10 @@
       "primary_geographic_focus": "Republic of the Congo",
       "ingredient_or_dish_mentions": [
         "cassava leaves",
+        "stew",
         "cassava",
         "fufu",
-        "stew",
+        "soup",
         "fish",
         "palm oil",
         "dried/smoked fish",
@@ -3901,7 +5401,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "congolese-pondu-and-fufu-cassava-nosh",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1288634941806897482",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -3978,7 +5478,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "percent-of-fat-people-in-africa",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6697160251042860528",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 8,
@@ -4048,7 +5548,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "somalia-bananas-and-warlords",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5601323318999976701",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -4123,7 +5623,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "how-to-make-sweet-nigerian-agege-bread",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4162409851148590575",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -4183,6 +5683,7 @@
         "chicken",
         "stew",
         "coconut",
+        "soup",
         "coconut milk",
         "milk",
         "pepper/chili",
@@ -4217,7 +5718,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-swahili-chicken-stew",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4906008022529892541",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -4276,6 +5777,7 @@
         "stew",
         "injera",
         "teff",
+        "soup",
         "pepper/chili",
         "salt",
         "tomato",
@@ -4302,7 +5804,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "three-ethiopian-eggplant-stew-recipes",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7196861064166529905",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -4388,7 +5890,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-countries-prostitution-buying",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4534499758654555639",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 8,
@@ -4452,7 +5954,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "usage-of-amen-and-ashe-or-ase",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-703164003284500964",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -4521,7 +6023,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "perfect-vegan-sauteed-yams",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-829778727160801262",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -4593,7 +6095,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "wearing-neck-rings",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7541757774153175912",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -4664,7 +6166,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "learn-about-millet-plants",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7882823635603685250",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -4735,7 +6237,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "maggi-cubes",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-9195968091262735762",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -4802,7 +6304,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "kola-nut-customs-benefits-uses-and-side",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4753628480103982084",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -4879,7 +6381,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "ethiopian-white-honey-drought",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3832682025953506916",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -4952,7 +6454,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "eating-and-cooking-lablab-beans",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2060231023952837130",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5026,7 +6528,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-pink-rice-island",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5072649332408244503",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -5104,7 +6606,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "turtle-soup-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2595390660911206730",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5155,6 +6657,7 @@
       "ingredient_or_dish_mentions": [
         "amaranth greens",
         "leafy greens",
+        "beans",
         "onion",
         "garlic",
         "pepper/chili",
@@ -5180,7 +6683,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "amaranth-plant",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4881381257372069964",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5238,6 +6741,7 @@
       "ingredient_or_dish_mentions": [
         "leafy greens",
         "cabbage",
+        "beans",
         "maize/corn",
         "salt",
         "porridge",
@@ -5263,7 +6767,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "easy-cabbage-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1215718187836634507",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -5336,7 +6840,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "ugali-oo-gahl-ee-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5061829177502634674",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 6,
@@ -5392,6 +6896,7 @@
       "ingredient_or_dish_mentions": [
         "lamb/mutton",
         "tagine",
+        "fish",
         "cinnamon",
         "butter/ghee",
         "salt",
@@ -5419,7 +6924,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "lamb-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-9054214281550938531",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -5501,7 +7006,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "better-cooking-with-shea-butter",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-515252855445024992",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5559,6 +7064,7 @@
         "soup",
         "kaldou",
         "sea bream",
+        "stew",
         "seafood",
         "pepper/chili",
         "rice",
@@ -5588,7 +7094,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "kaldou-sea-bream-fish-soup",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-9133656066392799705",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 9,
@@ -5658,7 +7164,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "best-ten-african-food-sayings-proverbs-quotes",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5287652045395455454",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -5711,6 +7217,7 @@
       "ingredient_or_dish_mentions": [
         "vermicelli",
         "chicken",
+        "fish",
         "thiébou",
         "rice",
         "wheat",
@@ -5735,7 +7242,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "senegalese-chicken-vermicelli-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3438201444411789076",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 6,
@@ -5784,6 +7291,7 @@
       "primary_geographic_focus": "Zambia",
       "ingredient_or_dish_mentions": [
         "chikanda (orchid tubers)",
+        "beans",
         "groundnut/peanut",
         "cake",
         "pepper/chili"
@@ -5803,7 +7311,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "rare-wild-vegetables-african-orchids",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2950128727174167185",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5852,6 +7360,7 @@
       "primary_geographic_focus": "Egypt",
       "ingredient_or_dish_mentions": [
         "pigeon",
+        "fish",
         "couscous",
         "milk",
         "cinnamon"
@@ -5875,7 +7384,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "what-does-pigeon-taste-like",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-28553779446699036",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5924,10 +7433,11 @@
         "beef",
         "curry",
         "apricot",
+        "stew",
+        "soup",
         "bread",
         "rice",
         "garlic",
-        "stew",
         "onion"
       ],
       "content_type": "recipe",
@@ -5943,7 +7453,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "south-african-beef-curry-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7770095607298401748",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -5998,6 +7508,7 @@
       "primary_geographic_focus": "Southern Africa",
       "ingredient_or_dish_mentions": [
         "braai",
+        "fish",
         "bread",
         "pepper/chili"
       ],
@@ -6025,7 +7536,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "learn-southern-africa-braai-vocabulary",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8758739265768534030",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -6108,7 +7619,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "growing-apples-in-africa",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6610634888732399339",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -6176,7 +7687,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "Dangerous-Venomous-Snakebites-Are-Common-In-Africa-Life-Saving-Treatment-Is-Not",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8153630009071228172",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -6245,7 +7756,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "life-and-death-of-african-man-ota-benga",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-600697211353755674",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -6321,7 +7832,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "giant-african-snails-are-about-size-of-an-average-sized-adult-fist",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4728999524398357152",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -6398,7 +7909,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "best-traditional-african-herbal",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-816889372840657415",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 9,
@@ -6466,7 +7977,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "fried-obuunu-plantains-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2564614214601413008",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -6534,7 +8045,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "pickled-lemon-seasoning",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7166227051549058661",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -6589,6 +8100,7 @@
         "butter/ghee",
         "chicken",
         "chicken feet",
+        "fish",
         "bread",
         "cumin",
         "flatbread",
@@ -6618,7 +8130,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "liver-lovers-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1115156692554661966",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -6705,7 +8217,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "zulu-african-beer-making",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8079326095547079253",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -6796,7 +8308,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "what-is-palm-wine",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6705415270099940333",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -6886,7 +8398,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "senegalese-sombi-sweet-milk-pudding",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3823998499237645059",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -6936,6 +8448,7 @@
       "ingredient_or_dish_mentions": [
         "chicken",
         "chicken feet",
+        "fish",
         "leafy greens",
         "tomato"
       ],
@@ -6958,7 +8471,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "how-to-prepare-chicken-feet",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2793471362104406151",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -7028,7 +8541,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "sarah-baartman-food-story",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5012480640839962295",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -7102,7 +8615,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "top-20-largest-countries-in-africa",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1947413642454887131",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -7164,7 +8677,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-folktale-story-of-first-banana",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1330275855859164502",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -7226,6 +8739,7 @@
       "ingredient_or_dish_mentions": [
         "pumpkin/squash",
         "stew",
+        "beans",
         "groundnut/peanut",
         "maize/corn",
         "sugar"
@@ -7263,7 +8777,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "zulu-sweet-and-creamy-mashed-pumpkin",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-9171065769878266588",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -7338,7 +8852,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "recipe-sudanese-moukhbaza-something",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4548741355183266998",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -7412,7 +8926,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "burdens-of-women-collecting-firewood-in",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1752051937810345469",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -7486,7 +9000,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "easy-sudanese-kisra-bread",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5469319077862234462",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -7561,7 +9075,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "sudanese-aseeda-honey-dessert-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2882887084190935967",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -7609,7 +9123,8 @@
       "primary_geographic_focus": "West Africa",
       "ingredient_or_dish_mentions": [
         "groundnut/peanut",
-        "Bambara groundnut"
+        "Bambara groundnut",
+        "beans"
       ],
       "content_type": "ingredient_profile",
       "estimated_reading_time_minutes": 5.4,
@@ -7632,7 +9147,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "bambara-groundnuts-and-peanuts-are-not",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5529218595402530933",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -7725,7 +9240,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "fried-fish-attieke-poisson-grille",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-6813353804179967628",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -7805,7 +9320,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-teeth-whitening-toothbrush-trees-natural-miswak-neem-siwak-twigs",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1031679061755132038",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -7871,7 +9386,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "whats-your-dagara-cosmology-sign",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3206587410606694646",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -7942,7 +9457,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "liberian-rice-riot-of-1979",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5574246559857033825",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -8012,7 +9527,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "survival-of-fattest",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4031466730981241218",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -8071,11 +9586,11 @@
       "ingredient_or_dish_mentions": [
         "cow foot",
         "stew",
+        "soup",
         "pepper/chili",
         "tomato",
         "onion",
-        "salt",
-        "soup"
+        "salt"
       ],
       "content_type": "recipe",
       "estimated_reading_time_minutes": 4.8,
@@ -8103,7 +9618,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "africa-sole-food-cow-foot-stew-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3888903471607375816",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -8171,7 +9686,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "africa-goliath-frogs-big-as-newborn-baby",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2838517634303670953",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -8233,8 +9748,9 @@
       "primary_geographic_focus": "South Africa",
       "ingredient_or_dish_mentions": [
         "amaranth greens",
-        "leafy greens",
         "soup",
+        "leafy greens",
+        "stew",
         "pepper/chili"
       ],
       "content_type": "recipe",
@@ -8270,7 +9786,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "imbuya-spinach-vegetable-soup",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2727862064767890399",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -8347,7 +9863,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "legal-drinking-age-in-africa",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1603162173531546782",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 9,
@@ -8405,9 +9921,10 @@
       "ingredient_or_dish_mentions": [
         "chicken",
         "chutney",
+        "stew",
+        "soup",
         "banana",
         "pepper/chili",
-        "stew",
         "cinnamon",
         "cloves",
         "curry",
@@ -8426,8 +9943,7 @@
         "ginger",
         "lamb/mutton",
         "leafy greens",
-        "lemon",
-        "maize/corn"
+        "lemon"
       ],
       "content_type": "recipe",
       "estimated_reading_time_minutes": 5.2,
@@ -8453,7 +9969,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-slow-cooker-recipes",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8897025982813557947",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -8545,7 +10061,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "how-to-make-banana-beer",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4798286256935729862",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -8632,7 +10148,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "afternoon-tea-honey-cake",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3035630578338646436",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -8713,7 +10229,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "mampoer-south-african-home-distilled",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7745970747096611683",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 11,
@@ -8762,6 +10278,7 @@
       "primary_geographic_focus": "African Diaspora",
       "ingredient_or_dish_mentions": [
         "okra",
+        "beans",
         "stew"
       ],
       "content_type": "field_notes",
@@ -8780,7 +10297,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "okra-plant-field-notes",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4994506551192931212",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -8855,7 +10372,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "uganda-luzira-maximum-security-prison",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3597373760586183150",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -8943,7 +10460,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "botswana-madombi-traditional-dumplings",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3642910207357106741",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -9034,7 +10551,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "mabuyu-baobab-juice",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5367247004707873835",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -9091,6 +10608,7 @@
       "ingredient_or_dish_mentions": [
         "chicken",
         "rice",
+        "fish",
         "onion",
         "salt",
         "tomato",
@@ -9124,7 +10642,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "south-african-smothered-chicken-inyama",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5289885059120417974",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -9211,7 +10729,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "homemade-groundnut-powder",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7092972822252535948",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 14,
@@ -9278,7 +10796,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "almost-half-of-agricultural-workers-in",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4296027864108140165",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 3,
@@ -9359,7 +10877,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "apple-tomato-chutney",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-8766411122543002917",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -9417,6 +10935,7 @@
         "oxtail",
         "stew",
         "potjiekos",
+        "soup",
         "pepper/chili",
         "salt"
       ],
@@ -9440,7 +10959,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "umsila-wenkomo-aka-oxtail-stew-slow",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4203122946244290106",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 12,
@@ -9511,7 +11030,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "cooking-in-mali",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5499213476141552413",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -9600,7 +11119,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "niebe-is-variety-of-cowpea-grown-by",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-5984128351628000889",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 13,
@@ -9674,7 +11193,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "marula-fruit-that-drives-elephants-mad",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2246340968757771660",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -9749,7 +11268,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "liberian-rice-bread-is-traditional",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4526596630263532897",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -9810,6 +11329,7 @@
         "mushroom",
         "soup",
         "eggs",
+        "stew",
         "tomato",
         "onion",
         "pap/maize porridge"
@@ -9837,7 +11357,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "zambian-impwa-eggplant-mushroom-soup",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-4216714635106484386",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -9920,7 +11440,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "savory-garlic-mashed-breadfruit-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-9030907919398266739",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 10,
@@ -9996,7 +11516,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "egyptian-karkaday-hibiscus-tea",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3926660222137531595",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 9,
@@ -10047,6 +11567,7 @@
         "palm oil",
         "stew",
         "groundnut/peanut",
+        "soup",
         "chicken",
         "fufu"
       ],
@@ -10070,7 +11591,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "nigerian-stew",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7597034367442472698",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -10146,7 +11667,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "papaya-seed-tea",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-1582795169711916280",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -10222,7 +11743,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "how-to-eat-fufu",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-3882435399679611582",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 5,
@@ -10310,7 +11831,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-american-kitchens-are-not-so",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-975216321568645931",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 4,
@@ -10366,6 +11887,7 @@
         "coconut",
         "milk",
         "onion",
+        "beans",
         "curry",
         "coconut milk",
         "garlic",
@@ -10392,7 +11914,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "curried-tanzanian-coconut-okra-recipe",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-7193401187925336658",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 8,
@@ -10485,7 +12007,7 @@
       "was_updated_after_publish": "yes",
       "url_slug": "african-regions-and-countries",
       "comment_count": 0,
-      "dataset_extracted_at": "2026-12-25T01:05:39Z",
+      "dataset_extracted_at": "2026-12-28T14:32:35Z",
       "blogger_urn": "tag:blogger.com,1999:blog-3791261586259430510.post-2537224197240982511",
       "author_uri": "http://www.blogger.com/profile/18096781687862726035",
       "label_count": 19,
